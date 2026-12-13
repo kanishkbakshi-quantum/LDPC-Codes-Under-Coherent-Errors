@@ -1,0 +1,14 @@
+# Direct dependencies only, versions read from `pip freeze` in the environment
+# the results were produced with (continuation 14, K4).  Transitive pins
+# (ecos, osqp, qdldl, scs, mpmath, setuptools) are deliberately omitted: they
+# are resolved by pip and were not queried.
+numpy==2.5.3
+scipy==1.18.1
+cvxpy==1.9.3
+clarabel==0.11.1
+stim==1.16.0
+PyMatching==2.4.0
+networkx==3.7
+sympy==1.14.0
+matplotlib==3.11.2
+pytest==9.2.0
