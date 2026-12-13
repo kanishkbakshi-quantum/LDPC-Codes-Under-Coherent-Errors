@@ -53,14 +53,3 @@ MIT. See [LICENSE](LICENSE).
 
 ## Citation
 Please cite this Github directory Directly
-
-```bibtex
-@article{Bakshi2026SectorSum,
-  author  = {Bakshi, Kanishk},
-  title   = {Exact Sector-Sum Laws for Stabilizer and Quantum {LDPC} Codes
-             Under Coherent Errors},
-  journal =,
-  year    = {2026},
-  note    = {Manuscript in preparation}
-}
-```
