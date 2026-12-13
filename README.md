@@ -52,13 +52,14 @@ gcc -O3 -o tools/b2_fast/b2_fast tools/b2_fast/b2_fast.c
 MIT. See [LICENSE](LICENSE).
 
 ## Citation
+Please cite this Github directory Directly
 
 ```bibtex
 @article{Bakshi2026SectorSum,
   author  = {Bakshi, Kanishk},
   title   = {Exact Sector-Sum Laws for Stabilizer and Quantum {LDPC} Codes
              Under Coherent Errors},
-  journal = {PRX Quantum},
+  journal =,
   year    = {2026},
   note    = {Manuscript in preparation}
 }
