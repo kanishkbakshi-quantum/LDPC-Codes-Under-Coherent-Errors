@@ -1,0 +1,597 @@
+part,code,quantity,value,note
+1,"[[4,2,2]]",gamma_pauli_X,0.75,pure X axis
+1,"[[4,2,2]]",gamma_opt_X,0.75,pure X axis
+1,"[[4,2,2]]",gamma_mw_X,0.75,pure X axis
+1,"[[4,2,2]]",gamma_tw_X,0.75,pure X axis
+1,"[[4,2,2]]",gamma_pauli_Y,0.75,pure Y axis
+1,"[[4,2,2]]",gamma_opt_Y,0.75,pure Y axis
+1,"[[4,2,2]]",gamma_mw_Y,0.75,pure Y axis
+1,"[[4,2,2]]",gamma_tw_Y,0.75,pure Y axis
+1,"[[4,2,2]]",gamma_pauli_Z,0.75,pure Z axis
+1,"[[4,2,2]]",gamma_opt_Z,0.75,pure Z axis
+1,"[[4,2,2]]",gamma_mw_Z,0.75,pure Z axis
+1,"[[4,2,2]]",gamma_tw_Z,0.75,pure Z axis
+1,"[[4,2,2]]",gamma_mw_X,0.75,naive law predicts 0.75
+1,"[[4,2,2]]",gamma_mw_Z,0.75,naive law predicts 0.75
+1,"[[4,2,2]]",gamma_mw_Y,0.75,naive law predicts 0.75
+1,"[[4,2,2]]",gamma_mw_XZ,0.75,naive law predicts 0.75
+1,"[[4,2,2]]",gamma_mw_XYZ,0.75,naive law predicts 0.75
+1,"[[4,2,2]]",gamma_mw_asym,0.75,naive law predicts 0.75
+1,"[[4,2,2]]",naive_law_worst_rel_mw,0,max |meas-pred| / max pure-axis |gamma|
+1,"[[4,2,2]]",naive_law_worst_abs_mw,0,max |meas-pred|
+1,"[[4,2,2]]",gamma_pauli_X,0.75,naive law predicts 0.75
+1,"[[4,2,2]]",gamma_pauli_Z,0.75,naive law predicts 0.75
+1,"[[4,2,2]]",gamma_pauli_Y,0.75,naive law predicts 0.75
+1,"[[4,2,2]]",gamma_pauli_XZ,0.75,naive law predicts 0.75
+1,"[[4,2,2]]",gamma_pauli_XYZ,0.75,naive law predicts 0.75
+1,"[[4,2,2]]",gamma_pauli_asym,0.75,naive law predicts 0.75
+1,"[[4,2,2]]",naive_law_worst_rel_pauli,0,max |meas-pred| / max pure-axis |gamma|
+1,"[[4,2,2]]",naive_law_worst_abs_pauli,0,max |meas-pred|
+1,"[[4,2,2]]",gamma_opt_X,0.75,naive law predicts 0.75
+1,"[[4,2,2]]",rho_opt_X,1,1 sectors
+1,"[[4,2,2]]",gamma_opt_Z,0.75,naive law predicts 0.75
+1,"[[4,2,2]]",rho_opt_Z,1,1 sectors
+1,"[[4,2,2]]",gamma_opt_Y,0.75,naive law predicts 0.75
+1,"[[4,2,2]]",rho_opt_Y,1,1 sectors
+1,"[[4,2,2]]",gamma_opt_XZ,0.75,naive law predicts 0.75
+1,"[[4,2,2]]",rho_opt_XZ,1,2 sectors
+1,"[[4,2,2]]",gamma_opt_XYZ,0.75,naive law predicts 0.75
+1,"[[4,2,2]]",rho_opt_XYZ,1,3 sectors
+1,"[[4,2,2]]",gamma_opt_asym,0.75,naive law predicts 0.75
+1,"[[4,2,2]]",rho_opt_asym,1,3 sectors
+1,"[[4,2,2]]",naive_law_worst_rel_opt,0,max |meas-pred| / max pure-axis |gamma|
+1,"[[4,2,2]]",naive_law_worst_abs_opt,0,max |meas-pred|
+1,"[[4,2,2]]",gamma_tw_X,0.75,naive law predicts 0.75
+1,"[[4,2,2]]",gamma_tw_Z,0.75,naive law predicts 0.75
+1,"[[4,2,2]]",gamma_tw_Y,0.75,naive law predicts 0.75
+1,"[[4,2,2]]",gamma_tw_XZ,0.75,naive law predicts 0.75
+1,"[[4,2,2]]",gamma_tw_XYZ,0.75,naive law predicts 0.75
+1,"[[4,2,2]]",gamma_tw_asym,0.75,naive law predicts 0.75
+1,"[[4,2,2]]",naive_law_worst_rel_tw,0,max |meas-pred| / max pure-axis |gamma|
+1,"[[4,2,2]]",naive_law_worst_abs_tw,0,max |meas-pred|
+1,"[[4,2,2]]",monomial_resid_mw,5.55111512312578e-16,degree-1 fit over 21 axes
+1,"[[4,2,2]]",mono_mw_nX^0nY^0nZ^2,0.75,
+1,"[[4,2,2]]",mono_mw_nX^0nY^2nZ^0,0.75,
+1,"[[4,2,2]]",mono_mw_nX^2nY^0nZ^0,0.750000000000001,
+1,"[[4,2,2]]",monomial_resid_pauli,5.55111512312578e-16,degree-1 fit over 21 axes
+1,"[[4,2,2]]",mono_pauli_nX^0nY^0nZ^2,0.75,
+1,"[[4,2,2]]",mono_pauli_nX^0nY^2nZ^0,0.75,
+1,"[[4,2,2]]",mono_pauli_nX^2nY^0nZ^0,0.750000000000001,
+1,"[[4,2,2]]",monomial_resid_opt,6.66133814775094e-16,degree-1 fit over 21 axes
+1,"[[4,2,2]]",mono_opt_nX^0nY^0nZ^2,0.75,
+1,"[[4,2,2]]",mono_opt_nX^0nY^2nZ^0,0.75,
+1,"[[4,2,2]]",mono_opt_nX^2nY^0nZ^0,0.750000000000001,
+1,"[[8,4,2]]",gamma_pauli_X,0.75,pure X axis
+1,"[[8,4,2]]",gamma_opt_X,0.4375,pure X axis
+1,"[[8,4,2]]",gamma_mw_X,0.75,pure X axis
+1,"[[8,4,2]]",gamma_tw_X,0.75,pure X axis
+1,"[[8,4,2]]",gamma_pauli_Y,0.75,pure Y axis
+1,"[[8,4,2]]",gamma_opt_Y,0.4375,pure Y axis
+1,"[[8,4,2]]",gamma_mw_Y,1.75,pure Y axis
+1,"[[8,4,2]]",gamma_tw_Y,0.75,pure Y axis
+1,"[[8,4,2]]",gamma_pauli_Z,1.5,pure Z axis
+1,"[[8,4,2]]",gamma_opt_Z,0.9375,pure Z axis
+1,"[[8,4,2]]",gamma_mw_Z,2.25,pure Z axis
+1,"[[8,4,2]]",gamma_tw_Z,1.5,pure Z axis
+1,"[[8,4,2]]",gamma_mw_X,0.75,naive law predicts 0.75
+1,"[[8,4,2]]",gamma_mw_Z,2.25,naive law predicts 2.25
+1,"[[8,4,2]]",gamma_mw_Y,1.75,naive law predicts 1.75
+1,"[[8,4,2]]",gamma_mw_XZ,1.5,naive law predicts 1.5
+1,"[[8,4,2]]",gamma_mw_XYZ,1.58333333333333,naive law predicts 1.58333333333
+1,"[[8,4,2]]",gamma_mw_asym,1.52777777777778,naive law predicts 1.52777777778
+1,"[[8,4,2]]",naive_law_worst_rel_mw,9.86864910777917e-17,max |meas-pred| / max pure-axis |gamma|
+1,"[[8,4,2]]",naive_law_worst_abs_mw,2.22044604925031e-16,max |meas-pred|
+1,"[[8,4,2]]",gamma_pauli_X,0.75,naive law predicts 0.75
+1,"[[8,4,2]]",gamma_pauli_Z,1.5,naive law predicts 1.5
+1,"[[8,4,2]]",gamma_pauli_Y,0.75,naive law predicts 0.75
+1,"[[8,4,2]]",gamma_pauli_XZ,1.125,naive law predicts 1.125
+1,"[[8,4,2]]",gamma_pauli_XYZ,1,naive law predicts 1
+1,"[[8,4,2]]",gamma_pauli_asym,1.08333333333333,naive law predicts 1.08333333333
+1,"[[8,4,2]]",naive_law_worst_rel_pauli,1.48029736616688e-16,max |meas-pred| / max pure-axis |gamma|
+1,"[[8,4,2]]",naive_law_worst_abs_pauli,2.22044604925031e-16,max |meas-pred|
+1,"[[8,4,2]]",gamma_opt_X,0.4375,naive law predicts 0.4375
+1,"[[8,4,2]]",rho_opt_X,0.583333333333333,5 sectors
+1,"[[8,4,2]]",gamma_opt_Z,0.9375,naive law predicts 0.9375
+1,"[[8,4,2]]",rho_opt_Z,0.625,1 sectors
+1,"[[8,4,2]]",gamma_opt_Y,0.4375,naive law predicts 0.4375
+1,"[[8,4,2]]",rho_opt_Y,0.583333333333333,5 sectors
+1,"[[8,4,2]]",gamma_opt_XZ,0.6875,naive law predicts 0.6875
+1,"[[8,4,2]]",rho_opt_XZ,0.611111111111111,6 sectors
+1,"[[8,4,2]]",gamma_opt_XYZ,0.604166666666667,naive law predicts 0.604166666667
+1,"[[8,4,2]]",rho_opt_XYZ,0.604166666666667,11 sectors
+1,"[[8,4,2]]",gamma_opt_asym,0.659722222222222,naive law predicts 0.659722222222
+1,"[[8,4,2]]",rho_opt_asym,0.608974358974359,11 sectors
+1,"[[8,4,2]]",naive_law_worst_rel_opt,3.5527136788005e-16,max |meas-pred| / max pure-axis |gamma|
+1,"[[8,4,2]]",naive_law_worst_abs_opt,3.33066907387547e-16,max |meas-pred|
+1,"[[8,4,2]]",gamma_tw_X,0.75,naive law predicts 0.75
+1,"[[8,4,2]]",gamma_tw_Z,1.5,naive law predicts 1.5
+1,"[[8,4,2]]",gamma_tw_Y,0.75,naive law predicts 0.75
+1,"[[8,4,2]]",gamma_tw_XZ,1.125,naive law predicts 1.125
+1,"[[8,4,2]]",gamma_tw_XYZ,1,naive law predicts 1
+1,"[[8,4,2]]",gamma_tw_asym,1.08333333333333,naive law predicts 1.08333333333
+1,"[[8,4,2]]",naive_law_worst_rel_tw,0,max |meas-pred| / max pure-axis |gamma|
+1,"[[8,4,2]]",naive_law_worst_abs_tw,0,max |meas-pred|
+1,"[[8,4,2]]",monomial_resid_mw,1.33226762955019e-15,degree-1 fit over 21 axes
+1,"[[8,4,2]]",mono_mw_nX^0nY^0nZ^2,2.25,
+1,"[[8,4,2]]",mono_mw_nX^0nY^2nZ^0,1.75,
+1,"[[8,4,2]]",mono_mw_nX^2nY^0nZ^0,0.750000000000001,
+1,"[[8,4,2]]",monomial_resid_pauli,2.22044604925031e-16,degree-1 fit over 21 axes
+1,"[[8,4,2]]",mono_pauli_nX^0nY^0nZ^2,1.5,
+1,"[[8,4,2]]",mono_pauli_nX^0nY^2nZ^0,0.75,
+1,"[[8,4,2]]",mono_pauli_nX^2nY^0nZ^0,0.75,
+1,"[[8,4,2]]",monomial_resid_opt,7.7715611723761e-16,degree-1 fit over 21 axes
+1,"[[8,4,2]]",mono_opt_nX^0nY^0nZ^2,0.9375,
+1,"[[8,4,2]]",mono_opt_nX^0nY^2nZ^0,0.4375,
+1,"[[8,4,2]]",mono_opt_nX^2nY^0nZ^0,0.4375,
+1,Steane,gamma_pauli_X,3.9375,pure X axis
+1,Steane,gamma_opt_X,3.9375,pure X axis
+1,Steane,gamma_mw_X,3.9375,pure X axis
+1,Steane,gamma_tw_X,1.3125,pure X axis
+1,Steane,gamma_pauli_Y,3.9375,pure Y axis
+1,Steane,gamma_opt_Y,3.9375,pure Y axis
+1,Steane,gamma_mw_Y,3.9375,pure Y axis
+1,Steane,gamma_tw_Y,1.3125,pure Y axis
+1,Steane,gamma_pauli_Z,3.9375,pure Z axis
+1,Steane,gamma_opt_Z,3.9375,pure Z axis
+1,Steane,gamma_mw_Z,3.9375,pure Z axis
+1,Steane,gamma_tw_Z,1.3125,pure Z axis
+1,Steane,gamma_mw_X,3.9375,naive law predicts 3.9375
+1,Steane,gamma_mw_Z,3.9375,naive law predicts 3.9375
+1,Steane,gamma_mw_Y,3.9375,naive law predicts 3.9375
+1,Steane,gamma_mw_XZ,1.96875,naive law predicts 1.96875
+1,Steane,gamma_mw_XYZ,1.89583333333333,naive law predicts 1.3125
+1,Steane,gamma_mw_asym,1.86342592592593,naive law predicts 1.60416666667
+1,Steane,naive_law_worst_rel_mw,0.148148148148148,max |meas-pred| / max pure-axis |gamma|
+1,Steane,naive_law_worst_abs_mw,0.583333333333332,max |meas-pred|
+1,Steane,gamma_pauli_X,3.9375,naive law predicts 3.9375
+1,Steane,gamma_pauli_Z,3.9375,naive law predicts 3.9375
+1,Steane,gamma_pauli_Y,3.9375,naive law predicts 3.9375
+1,Steane,gamma_pauli_XZ,1.96875,naive law predicts 1.96875
+1,Steane,gamma_pauli_XYZ,1.89583333333333,naive law predicts 1.3125
+1,Steane,gamma_pauli_asym,1.86342592592593,naive law predicts 1.60416666667
+1,Steane,naive_law_worst_rel_pauli,0.148148148148148,max |meas-pred| / max pure-axis |gamma|
+1,Steane,naive_law_worst_abs_pauli,0.583333333333332,max |meas-pred|
+1,Steane,gamma_opt_X,3.9375,naive law predicts 3.9375
+1,Steane,rho_opt_X,3,7 sectors
+1,Steane,gamma_opt_Z,3.9375,naive law predicts 3.9375
+1,Steane,rho_opt_Z,3,7 sectors
+1,Steane,gamma_opt_Y,3.9375,naive law predicts 3.9375
+1,Steane,rho_opt_Y,3,7 sectors
+1,Steane,gamma_opt_XZ,1.96875,naive law predicts 1.96875
+1,Steane,rho_opt_XZ,3,56 sectors
+1,Steane,gamma_opt_XYZ,1.89583333333333,naive law predicts 1.3125
+1,Steane,rho_opt_XYZ,1.85714285714285,63 sectors
+1,Steane,gamma_opt_asym,1.86342592592593,naive law predicts 1.60416666667
+1,Steane,rho_opt_asym,2.3469387755102,63 sectors
+1,Steane,naive_law_worst_rel_opt,0.148148148148148,max |meas-pred| / max pure-axis |gamma|
+1,Steane,naive_law_worst_abs_opt,0.583333333333332,max |meas-pred|
+1,Steane,gamma_tw_X,1.3125,naive law predicts 1.3125
+1,Steane,gamma_tw_Z,1.3125,naive law predicts 1.3125
+1,Steane,gamma_tw_Y,1.3125,naive law predicts 1.3125
+1,Steane,gamma_tw_XZ,0.65625,naive law predicts 0.65625
+1,Steane,gamma_tw_XYZ,1.02083333333334,naive law predicts 0.4375
+1,Steane,gamma_tw_asym,0.793981481481482,naive law predicts 0.534722222222
+1,Steane,naive_law_worst_rel_tw,0.444444444444446,max |meas-pred| / max pure-axis |gamma|
+1,Steane,naive_law_worst_abs_tw,0.583333333333335,max |meas-pred|
+1,Steane,monomial_resid_mw,7.99360577730113e-15,degree-2 fit over 21 axes
+1,Steane,mono_mw_nX^0nY^0nZ^4,3.9375,
+1,Steane,mono_mw_nX^0nY^2nZ^2,2.62499999999999,
+1,Steane,mono_mw_nX^0nY^4nZ^0,3.9375,
+1,Steane,mono_mw_nX^2nY^0nZ^2,4.44089209850063e-16,
+1,Steane,mono_mw_nX^2nY^2nZ^0,2.625,
+1,Steane,mono_mw_nX^4nY^0nZ^0,3.93749999999999,
+1,Steane,monomial_resid_pauli,7.99360577730113e-15,degree-2 fit over 21 axes
+1,Steane,mono_pauli_nX^0nY^0nZ^4,3.9375,
+1,Steane,mono_pauli_nX^0nY^2nZ^2,2.62499999999999,
+1,Steane,mono_pauli_nX^0nY^4nZ^0,3.9375,
+1,Steane,mono_pauli_nX^2nY^0nZ^2,4.44089209850063e-16,
+1,Steane,mono_pauli_nX^2nY^2nZ^0,2.625,
+1,Steane,mono_pauli_nX^4nY^0nZ^0,3.93749999999999,
+1,Steane,monomial_resid_opt,7.99360577730113e-15,degree-2 fit over 21 axes
+1,Steane,mono_opt_nX^0nY^0nZ^4,3.9375,
+1,Steane,mono_opt_nX^0nY^2nZ^2,2.62499999999999,
+1,Steane,mono_opt_nX^0nY^4nZ^0,3.9375,
+1,Steane,mono_opt_nX^2nY^0nZ^2,4.44089209850063e-16,
+1,Steane,mono_opt_nX^2nY^2nZ^0,2.625,
+1,Steane,mono_opt_nX^4nY^0nZ^0,3.93749999999999,
+1,"BB[[18,4,4]]",gamma_pauli_X,5.625,pure X axis
+1,"BB[[18,4,4]]",gamma_opt_X,2.109375,pure X axis
+1,"BB[[18,4,4]]",gamma_mw_X,5.625,pure X axis
+1,"BB[[18,4,4]]",gamma_tw_X,5.625,pure X axis
+1,"BB[[18,4,4]]",gamma_pauli_Y,5.625,pure Y axis
+1,"BB[[18,4,4]]",gamma_opt_Y,2.109375,pure Y axis
+1,"BB[[18,4,4]]",gamma_mw_Y,5.625,pure Y axis
+1,"BB[[18,4,4]]",gamma_tw_Y,5.625,pure Y axis
+1,"BB[[18,4,4]]",gamma_pauli_Z,5.625,pure Z axis
+1,"BB[[18,4,4]]",gamma_opt_Z,2.109375,pure Z axis
+1,"BB[[18,4,4]]",gamma_mw_Z,5.625,pure Z axis
+1,"BB[[18,4,4]]",gamma_tw_Z,5.625,pure Z axis
+1,"BB[[18,4,4]]",gamma_mw_X,5.625,naive law predicts 5.625
+1,"BB[[18,4,4]]",gamma_mw_Z,5.625,naive law predicts 5.625
+1,"BB[[18,4,4]]",gamma_mw_Y,5.625,naive law predicts 5.625
+1,"BB[[18,4,4]]",gamma_mw_XZ,2.8125,naive law predicts 2.8125
+1,"BB[[18,4,4]]",gamma_mw_XYZ,4.37500000000006,naive law predicts 1.875
+1,"BB[[18,4,4]]",gamma_mw_asym,3.40277777777772,naive law predicts 2.29166666667
+1,"BB[[18,4,4]]",naive_law_worst_rel_mw,0.444444444444454,max |meas-pred| / max pure-axis |gamma|
+1,"BB[[18,4,4]]",naive_law_worst_abs_mw,2.50000000000006,max |meas-pred|
+1,"BB[[18,4,4]]",gamma_pauli_X,5.625,naive law predicts 5.625
+1,"BB[[18,4,4]]",gamma_pauli_Z,5.625,naive law predicts 5.625
+1,"BB[[18,4,4]]",gamma_pauli_Y,5.625,naive law predicts 5.625
+1,"BB[[18,4,4]]",gamma_pauli_XZ,2.8125,naive law predicts 2.8125
+1,"BB[[18,4,4]]",gamma_pauli_XYZ,1.875,naive law predicts 1.875
+1,"BB[[18,4,4]]",gamma_pauli_asym,2.29166666666667,naive law predicts 2.29166666667
+1,"BB[[18,4,4]]",naive_law_worst_rel_pauli,6.31593542897867e-16,max |meas-pred| / max pure-axis |gamma|
+1,"BB[[18,4,4]]",naive_law_worst_abs_pauli,3.5527136788005e-15,max |meas-pred|
+1,"BB[[18,4,4]]",gamma_opt_X,2.109375,naive law predicts 2.109375
+1,"BB[[18,4,4]]",rho_opt_X,0.375,63 sectors
+1,"BB[[18,4,4]]",gamma_opt_Z,2.109375,naive law predicts 2.109375
+1,"BB[[18,4,4]]",rho_opt_Z,0.375,63 sectors
+1,"BB[[18,4,4]]",gamma_opt_Y,2.109375,naive law predicts 2.109375
+1,"BB[[18,4,4]]",rho_opt_Y,0.375,63 sectors
+1,"BB[[18,4,4]]",gamma_opt_XZ,1.0546875,naive law predicts 1.0546875
+1,"BB[[18,4,4]]",rho_opt_XZ,0.375,432 sectors
+1,"BB[[18,4,4]]",gamma_opt_XYZ,0.703125000000001,naive law predicts 0.703125
+1,"BB[[18,4,4]]",rho_opt_XYZ,0.375000000000001,1107 sectors
+1,"BB[[18,4,4]]",gamma_opt_asym,0.859375000000002,naive law predicts 0.859375
+1,"BB[[18,4,4]]",rho_opt_asym,0.375,1107 sectors
+1,"BB[[18,4,4]]",naive_law_worst_rel_opt,8.94757519105311e-16,max |meas-pred| / max pure-axis |gamma|
+1,"BB[[18,4,4]]",naive_law_worst_abs_opt,1.88737914186277e-15,max |meas-pred|
+1,"BB[[18,4,4]]",gamma_tw_X,5.625,naive law predicts 5.625
+1,"BB[[18,4,4]]",gamma_tw_Z,5.625,naive law predicts 5.625
+1,"BB[[18,4,4]]",gamma_tw_Y,5.625,naive law predicts 5.625
+1,"BB[[18,4,4]]",gamma_tw_XZ,2.8125,naive law predicts 2.8125
+1,"BB[[18,4,4]]",gamma_tw_XYZ,1.875,naive law predicts 1.875
+1,"BB[[18,4,4]]",gamma_tw_asym,2.29166666666667,naive law predicts 2.29166666667
+1,"BB[[18,4,4]]",naive_law_worst_rel_tw,6.31593542897867e-16,max |meas-pred| / max pure-axis |gamma|
+1,"BB[[18,4,4]]",naive_law_worst_abs_tw,3.5527136788005e-15,max |meas-pred|
+1,"BB[[18,4,4]]",monomial_resid_mw,5.32907051820075e-14,degree-2 fit over 21 axes
+1,"BB[[18,4,4]]",mono_mw_nX^0nY^0nZ^4,5.625,
+1,"BB[[18,4,4]]",mono_mw_nX^0nY^2nZ^2,11.25,
+1,"BB[[18,4,4]]",mono_mw_nX^0nY^4nZ^0,5.625,
+1,"BB[[18,4,4]]",mono_mw_nX^2nY^0nZ^2,-3.90798504668055e-14,
+1,"BB[[18,4,4]]",mono_mw_nX^2nY^2nZ^0,11.2500000000001,
+1,"BB[[18,4,4]]",mono_mw_nX^4nY^0nZ^0,5.62499999999998,
+1,"BB[[18,4,4]]",monomial_resid_pauli,8.88178419700125e-15,degree-2 fit over 21 axes
+1,"BB[[18,4,4]]",mono_pauli_nX^0nY^0nZ^4,5.625,
+1,"BB[[18,4,4]]",mono_pauli_nX^0nY^2nZ^2,-2.22044604925031e-15,
+1,"BB[[18,4,4]]",mono_pauli_nX^0nY^4nZ^0,5.625,
+1,"BB[[18,4,4]]",mono_pauli_nX^2nY^0nZ^2,1.99840144432528e-15,
+1,"BB[[18,4,4]]",mono_pauli_nX^2nY^2nZ^0,-5.27355936696949e-15,
+1,"BB[[18,4,4]]",mono_pauli_nX^4nY^0nZ^0,5.62499999999999,
+1,"BB[[18,4,4]]",monomial_resid_opt,3.5527136788005e-15,degree-2 fit over 21 axes
+1,"BB[[18,4,4]]",mono_opt_nX^0nY^0nZ^4,2.109375,
+1,"BB[[18,4,4]]",mono_opt_nX^0nY^2nZ^2,-1.33226762955019e-15,
+1,"BB[[18,4,4]]",mono_opt_nX^0nY^4nZ^0,2.109375,
+1,"BB[[18,4,4]]",mono_opt_nX^2nY^0nZ^2,7.7715611723761e-16,
+1,"BB[[18,4,4]]",mono_opt_nX^2nY^2nZ^0,2.60902410786912e-15,
+1,"BB[[18,4,4]]",mono_opt_nX^4nY^0nZ^0,2.109375,
+1,"BB[[48,4,4]]",gamma_pauli_X,2,pure X axis
+1,"BB[[48,4,4]]",gamma_opt_X,1.6875,pure X axis
+1,"BB[[48,4,4]]",gamma_mw_X,2,pure X axis
+1,"BB[[48,4,4]]",gamma_tw_X,2,pure X axis
+1,"BB[[48,4,4]]",gamma_pauli_Y,0,pure Y axis
+1,"BB[[48,4,4]]",gamma_opt_Y,0,pure Y axis
+1,"BB[[48,4,4]]",gamma_mw_Y,4,pure Y axis
+1,"BB[[48,4,4]]",gamma_tw_Y,0,pure Y axis
+1,"BB[[48,4,4]]",gamma_pauli_Z,2,pure Z axis
+1,"BB[[48,4,4]]",gamma_opt_Z,1.6875,pure Z axis
+1,"BB[[48,4,4]]",gamma_mw_Z,2,pure Z axis
+1,"BB[[48,4,4]]",gamma_tw_Z,2,pure Z axis
+1,"BB[[48,4,4]]",gamma_mw_X,2,naive law predicts 2
+1,"BB[[48,4,4]]",gamma_mw_Z,2,naive law predicts 2
+1,"BB[[48,4,4]]",gamma_mw_Y,4,naive law predicts 4
+1,"BB[[48,4,4]]",gamma_mw_XZ,1,naive law predicts 1
+1,"BB[[48,4,4]]",gamma_mw_XYZ,1.77777777777777,naive law predicts 0.888888888889
+1,"BB[[48,4,4]]",gamma_mw_asym,1.23456790123457,naive law predicts 0.83950617284
+1,"BB[[48,4,4]]",naive_law_worst_rel_mw,0.222222222222221,max |meas-pred| / max pure-axis |gamma|
+1,"BB[[48,4,4]]",naive_law_worst_abs_mw,0.888888888888885,max |meas-pred|
+1,"BB[[48,4,4]]",gamma_pauli_X,2,naive law predicts 2
+1,"BB[[48,4,4]]",gamma_pauli_Z,2,naive law predicts 2
+1,"BB[[48,4,4]]",gamma_pauli_Y,0,naive law predicts 0
+1,"BB[[48,4,4]]",gamma_pauli_XZ,1,naive law predicts 1
+1,"BB[[48,4,4]]",gamma_pauli_XYZ,0.444444444444445,naive law predicts 0.444444444444
+1,"BB[[48,4,4]]",gamma_pauli_asym,0.790123456790124,naive law predicts 0.79012345679
+1,"BB[[48,4,4]]",naive_law_worst_rel_pauli,3.88578058618805e-16,max |meas-pred| / max pure-axis |gamma|
+1,"BB[[48,4,4]]",naive_law_worst_abs_pauli,7.7715611723761e-16,max |meas-pred|
+1,"BB[[48,4,4]]",gamma_opt_X,1.6875,naive law predicts 1.6875
+1,"BB[[48,4,4]]",rho_opt_X,0.84375,1096 sectors
+1,"BB[[48,4,4]]",gamma_opt_Z,1.6875,naive law predicts 1.6875
+1,"BB[[48,4,4]]",rho_opt_Z,0.84375,1096 sectors
+1,"BB[[48,4,4]]",gamma_opt_Y,0,naive law predicts 0
+1,"BB[[48,4,4]]",rho_opt_Y,nan,1128 sectors
+1,"BB[[48,4,4]]",gamma_opt_XZ,0.84375,naive law predicts 0.84375
+1,"BB[[48,4,4]]",rho_opt_XZ,0.84375,4448 sectors
+1,"BB[[48,4,4]]",gamma_opt_XYZ,0.375000000000001,naive law predicts 0.375
+1,"BB[[48,4,4]]",rho_opt_XYZ,0.84375,10088 sectors
+1,"BB[[48,4,4]]",gamma_opt_asym,0.666666666666666,naive law predicts 0.666666666667
+1,"BB[[48,4,4]]",rho_opt_asym,0.843749999999998,10088 sectors
+1,"BB[[48,4,4]]",naive_law_worst_rel_opt,3.28954970259306e-16,max |meas-pred| / max pure-axis |gamma|
+1,"BB[[48,4,4]]",naive_law_worst_abs_opt,5.55111512312578e-16,max |meas-pred|
+1,"BB[[48,4,4]]",gamma_tw_X,2,naive law predicts 2
+1,"BB[[48,4,4]]",gamma_tw_Z,2,naive law predicts 2
+1,"BB[[48,4,4]]",gamma_tw_Y,0,naive law predicts 0
+1,"BB[[48,4,4]]",gamma_tw_XZ,1,naive law predicts 1
+1,"BB[[48,4,4]]",gamma_tw_XYZ,0.444444444444445,naive law predicts 0.444444444444
+1,"BB[[48,4,4]]",gamma_tw_asym,0.790123456790124,naive law predicts 0.79012345679
+1,"BB[[48,4,4]]",naive_law_worst_rel_tw,3.88578058618805e-16,max |meas-pred| / max pure-axis |gamma|
+1,"BB[[48,4,4]]",naive_law_worst_abs_tw,7.7715611723761e-16,max |meas-pred|
+1,"BB[[48,4,4]]",monomial_resid_mw,6.66133814775094e-15,degree-2 fit over 21 axes
+1,"BB[[48,4,4]]",mono_mw_nX^0nY^0nZ^4,2,
+1,"BB[[48,4,4]]",mono_mw_nX^0nY^2nZ^2,4,
+1,"BB[[48,4,4]]",mono_mw_nX^0nY^4nZ^0,4,
+1,"BB[[48,4,4]]",mono_mw_nX^2nY^0nZ^2,-8.88178419700125e-16,
+1,"BB[[48,4,4]]",mono_mw_nX^2nY^2nZ^0,4,
+1,"BB[[48,4,4]]",mono_mw_nX^4nY^0nZ^0,1.99999999999999,
+1,"BB[[48,4,4]]",monomial_resid_pauli,2.22044604925031e-15,degree-2 fit over 21 axes
+1,"BB[[48,4,4]]",mono_pauli_nX^0nY^0nZ^4,2,
+1,"BB[[48,4,4]]",mono_pauli_nX^0nY^2nZ^2,-1.99840144432528e-15,
+1,"BB[[48,4,4]]",mono_pauli_nX^0nY^4nZ^0,-2.22044604925031e-16,
+1,"BB[[48,4,4]]",mono_pauli_nX^2nY^0nZ^2,1.22124532708767e-15,
+1,"BB[[48,4,4]]",mono_pauli_nX^2nY^2nZ^0,1.47798440153224e-15,
+1,"BB[[48,4,4]]",mono_pauli_nX^4nY^0nZ^0,2,
+1,"BB[[48,4,4]]",monomial_resid_opt,1.99840144432528e-15,degree-2 fit over 21 axes
+1,"BB[[48,4,4]]",mono_opt_nX^0nY^0nZ^4,1.6875,
+1,"BB[[48,4,4]]",mono_opt_nX^0nY^2nZ^2,-2.22044604925031e-15,
+1,"BB[[48,4,4]]",mono_opt_nX^0nY^4nZ^0,-2.35922392732846e-16,
+1,"BB[[48,4,4]]",mono_opt_nX^2nY^0nZ^2,1.27675647831893e-15,
+1,"BB[[48,4,4]]",mono_opt_nX^2nY^2nZ^0,1.25593979660721e-15,
+1,"BB[[48,4,4]]",mono_opt_nX^4nY^0nZ^0,1.6875,
+2,"[[4,2,2]]",weight_w_patterns_X,4,3-Pauli alphabet
+2,"[[4,2,2]]",weight_w_patterns_Z,4,3-Pauli alphabet
+2,"[[4,2,2]]",weight_w_patterns_Y,4,3-Pauli alphabet
+2,"[[4,2,2]]",weight_w_patterns_mixed,0,3-Pauli alphabet
+2,"[[4,2,2]]",multi_coset_sectors_X,1,
+2,"[[4,2,2]]",multi_coset_sectors_Z,1,
+2,"[[4,2,2]]",multi_coset_sectors_Y,1,
+2,"[[4,2,2]]",multi_coset_sectors_mixed,0,
+2,"[[4,2,2]]",mixed_premise_asserted,1,even d_ax: asserted zero
+2,"[[4,2,2]]",pureY_sectors_with_4_cosets,1,
+2,"[[4,2,2]]",pureY_all_commuting,1,pairwise-commuting logical Paulis in every pure-Y sector
+2,"[[4,2,2]]",isotropy_spread_mw,0,"(max-min)/max over X, Y, Z"
+2,"[[4,2,2]]",isotropy_spread_pauli,0,"(max-min)/max over X, Y, Z"
+2,"[[4,2,2]]",isotropy_spread_opt,0,"(max-min)/max over X, Y, Z"
+2,"[[4,2,2]]",isotropy_spread_tw,0,"(max-min)/max over X, Y, Z"
+2,"[[8,4,2]]",weight_w_patterns_X,8,3-Pauli alphabet
+2,"[[8,4,2]]",weight_w_patterns_Z,8,3-Pauli alphabet
+2,"[[8,4,2]]",weight_w_patterns_Y,8,3-Pauli alphabet
+2,"[[8,4,2]]",weight_w_patterns_mixed,0,3-Pauli alphabet
+2,"[[8,4,2]]",multi_coset_sectors_X,2,
+2,"[[8,4,2]]",multi_coset_sectors_Z,1,
+2,"[[8,4,2]]",multi_coset_sectors_Y,2,
+2,"[[8,4,2]]",multi_coset_sectors_mixed,0,
+2,"[[8,4,2]]",mixed_premise_asserted,1,even d_ax: asserted zero
+2,"[[8,4,2]]",pureY_sectors_with_1_cosets,3,
+2,"[[8,4,2]]",pureY_sectors_with_2_cosets,1,
+2,"[[8,4,2]]",pureY_sectors_with_3_cosets,1,
+2,"[[8,4,2]]",pureY_all_commuting,0,pairwise-commuting logical Paulis in every pure-Y sector
+2,"[[8,4,2]]",isotropy_spread_mw,0.666666666666667,"(max-min)/max over X, Y, Z"
+2,"[[8,4,2]]",isotropy_spread_pauli,0.5,"(max-min)/max over X, Y, Z"
+2,"[[8,4,2]]",isotropy_spread_opt,0.533333333333333,"(max-min)/max over X, Y, Z"
+2,"[[8,4,2]]",isotropy_spread_tw,0.5,"(max-min)/max over X, Y, Z"
+2,Steane,weight_w_patterns_X,21,3-Pauli alphabet
+2,Steane,weight_w_patterns_Z,21,3-Pauli alphabet
+2,Steane,weight_w_patterns_Y,21,3-Pauli alphabet
+2,Steane,weight_w_patterns_mixed,126,3-Pauli alphabet
+2,Steane,multi_coset_sectors_X,0,
+2,Steane,multi_coset_sectors_Z,0,
+2,Steane,multi_coset_sectors_Y,0,
+2,Steane,multi_coset_sectors_mixed,42,
+2,Steane,mixed_premise_asserted,0,"odd d_ax: reported, not asserted"
+2,Steane,pureY_sectors_with_1_cosets,7,
+2,Steane,pureY_all_commuting,1,pairwise-commuting logical Paulis in every pure-Y sector
+2,Steane,isotropy_spread_mw,0,"(max-min)/max over X, Y, Z"
+2,Steane,isotropy_spread_pauli,0,"(max-min)/max over X, Y, Z"
+2,Steane,isotropy_spread_opt,0,"(max-min)/max over X, Y, Z"
+2,Steane,isotropy_spread_tw,0,"(max-min)/max over X, Y, Z"
+2,"BB[[18,4,4]]",weight_w_patterns_X,153,3-Pauli alphabet
+2,"BB[[18,4,4]]",weight_w_patterns_Z,153,3-Pauli alphabet
+2,"BB[[18,4,4]]",weight_w_patterns_Y,153,3-Pauli alphabet
+2,"BB[[18,4,4]]",weight_w_patterns_mixed,918,3-Pauli alphabet
+2,"BB[[18,4,4]]",multi_coset_sectors_X,45,
+2,"BB[[18,4,4]]",multi_coset_sectors_Z,45,
+2,"BB[[18,4,4]]",multi_coset_sectors_Y,45,
+2,"BB[[18,4,4]]",multi_coset_sectors_mixed,0,
+2,"BB[[18,4,4]]",mixed_premise_asserted,1,even d_ax: asserted zero
+2,"BB[[18,4,4]]",pureY_sectors_with_1_cosets,18,
+2,"BB[[18,4,4]]",pureY_sectors_with_3_cosets,45,
+2,"BB[[18,4,4]]",pureY_all_commuting,1,pairwise-commuting logical Paulis in every pure-Y sector
+2,"BB[[18,4,4]]",isotropy_spread_mw,0,"(max-min)/max over X, Y, Z"
+2,"BB[[18,4,4]]",isotropy_spread_pauli,0,"(max-min)/max over X, Y, Z"
+2,"BB[[18,4,4]]",isotropy_spread_opt,0,"(max-min)/max over X, Y, Z"
+2,"BB[[18,4,4]]",isotropy_spread_tw,0,"(max-min)/max over X, Y, Z"
+2,"BB[[48,4,4]]",weight_w_patterns_X,1128,3-Pauli alphabet
+2,"BB[[48,4,4]]",weight_w_patterns_Z,1128,3-Pauli alphabet
+2,"BB[[48,4,4]]",weight_w_patterns_Y,1128,3-Pauli alphabet
+2,"BB[[48,4,4]]",weight_w_patterns_mixed,6768,3-Pauli alphabet
+2,"BB[[48,4,4]]",multi_coset_sectors_X,28,
+2,"BB[[48,4,4]]",multi_coset_sectors_Z,28,
+2,"BB[[48,4,4]]",multi_coset_sectors_Y,0,
+2,"BB[[48,4,4]]",multi_coset_sectors_mixed,0,
+2,"BB[[48,4,4]]",mixed_premise_asserted,1,even d_ax: asserted zero
+2,"BB[[48,4,4]]",pureY_sectors_with_1_cosets,1128,
+2,"BB[[48,4,4]]",pureY_all_commuting,1,pairwise-commuting logical Paulis in every pure-Y sector
+2,"BB[[48,4,4]]",isotropy_spread_mw,0.5,"(max-min)/max over X, Y, Z"
+2,"BB[[48,4,4]]",isotropy_spread_pauli,1,"(max-min)/max over X, Y, Z"
+2,"BB[[48,4,4]]",isotropy_spread_opt,1,"(max-min)/max over X, Y, Z"
+2,"BB[[48,4,4]]",isotropy_spread_tw,1,"(max-min)/max over X, Y, Z"
+3,"[[4,2,2]]",dense_gamma_mw_X,0.749999998669548,"dense 2^n, W = I (min-weight table)"
+3,"[[4,2,2]]",dense_gamma_pauli_X,0.749999998669548,"dense 2^n, optimal Pauli frame"
+3,"[[4,2,2]]",dense_gamma_opt_X,0.749999998669548,"dense 2^n, theta-independent polar"
+3,"[[4,2,2]]",rho_opt_X,1,gamma_opt / gamma_tw
+3,"[[4,2,2]]",dense_gamma_mw_Z,0.749999998672324,"dense 2^n, W = I (min-weight table)"
+3,"[[4,2,2]]",dense_gamma_pauli_Z,0.749999998672324,"dense 2^n, optimal Pauli frame"
+3,"[[4,2,2]]",dense_gamma_opt_Z,0.749999998672324,"dense 2^n, theta-independent polar"
+3,"[[4,2,2]]",rho_opt_Z,1,gamma_opt / gamma_tw
+3,"[[4,2,2]]",dense_gamma_mw_Y,0.749999998669548,"dense 2^n, W = I (min-weight table)"
+3,"[[4,2,2]]",dense_gamma_pauli_Y,0.749999998669548,"dense 2^n, optimal Pauli frame"
+3,"[[4,2,2]]",dense_gamma_opt_Y,0.749999998669548,"dense 2^n, theta-independent polar"
+3,"[[4,2,2]]",rho_opt_Y,1,gamma_opt / gamma_tw
+3,"[[4,2,2]]",dense_gamma_mw_XZ,0.749999998198527,"dense 2^n, W = I (min-weight table)"
+3,"[[4,2,2]]",dense_gamma_pauli_XZ,0.749999998198527,"dense 2^n, optimal Pauli frame"
+3,"[[4,2,2]]",dense_gamma_opt_XZ,0.749999998198526,"dense 2^n, theta-independent polar"
+3,"[[4,2,2]]",rho_opt_XZ,1,gamma_opt / gamma_tw
+3,"[[4,2,2]]",dense_gamma_mw_XYZ,0.749999998112863,"dense 2^n, W = I (min-weight table)"
+3,"[[4,2,2]]",dense_gamma_pauli_XYZ,0.749999998112863,"dense 2^n, optimal Pauli frame"
+3,"[[4,2,2]]",dense_gamma_opt_XYZ,0.749999998112863,"dense 2^n, theta-independent polar"
+3,"[[4,2,2]]",rho_opt_XYZ,1,gamma_opt / gamma_tw
+3,"[[4,2,2]]",dense_gamma_mw_asym,0.749999998158096,"dense 2^n, W = I (min-weight table)"
+3,"[[4,2,2]]",dense_gamma_pauli_asym,0.749999998158096,"dense 2^n, optimal Pauli frame"
+3,"[[4,2,2]]",dense_gamma_opt_asym,0.749999998158096,"dense 2^n, theta-independent polar"
+3,"[[4,2,2]]",rho_opt_asym,1,gamma_opt / gamma_tw
+3,"[[8,4,2]]",dense_gamma_mw_X,0.750000025115828,"dense 2^n, W = I (min-weight table)"
+3,"[[8,4,2]]",dense_gamma_pauli_X,0.750000025115828,"dense 2^n, optimal Pauli frame"
+3,"[[8,4,2]]",dense_gamma_opt_X,0.437500037752011,"dense 2^n, theta-independent polar"
+3,"[[8,4,2]]",rho_opt_X,0.583333333333333,gamma_opt / gamma_tw
+3,"[[8,4,2]]",dense_gamma_mw_Z,2.2499999258108,"dense 2^n, W = I (min-weight table)"
+3,"[[8,4,2]]",dense_gamma_pauli_Z,1.4999999758799,"dense 2^n, optimal Pauli frame"
+3,"[[8,4,2]]",dense_gamma_opt_Z,0.937499991668377,"dense 2^n, theta-independent polar"
+3,"[[8,4,2]]",rho_opt_Z,0.625,gamma_opt / gamma_tw
+3,"[[8,4,2]]",dense_gamma_mw_Y,1.74999996918558,"dense 2^n, W = I (min-weight table)"
+3,"[[8,4,2]]",dense_gamma_pauli_Y,0.750000033445424,"dense 2^n, optimal Pauli frame"
+3,"[[8,4,2]]",dense_gamma_opt_Y,0.437500047435242,"dense 2^n, theta-independent polar"
+3,"[[8,4,2]]",rho_opt_Y,0.583333333333333,gamma_opt / gamma_tw
+3,"[[8,4,2]]",dense_gamma_mw_XZ,1.49999998283005,"dense 2^n, W = I (min-weight table)"
+3,"[[8,4,2]]",dense_gamma_pauli_XZ,1.12500000716173,"dense 2^n, optimal Pauli frame"
+3,"[[8,4,2]]",dense_gamma_opt_XZ,0.687500030543943,"dense 2^n, theta-independent polar"
+3,"[[8,4,2]]",rho_opt_XZ,0.611111111111111,gamma_opt / gamma_tw
+3,"[[8,4,2]]",dense_gamma_mw_XYZ,1.58269158662094,"dense 2^n, W = I (min-weight table)"
+3,"[[8,4,2]]",dense_gamma_pauli_XYZ,1.0000000400181,"dense 2^n, optimal Pauli frame"
+3,"[[8,4,2]]",dense_gamma_opt_XYZ,0.60416673044905,"dense 2^n, theta-independent polar"
+3,"[[8,4,2]]",rho_opt_XYZ,0.604166666666667,gamma_opt / gamma_tw
+3,"[[8,4,2]]",dense_gamma_mw_asym,1.52728375082752,"dense 2^n, W = I (min-weight table)"
+3,"[[8,4,2]]",dense_gamma_pauli_asym,1.08333335985049,"dense 2^n, optimal Pauli frame"
+3,"[[8,4,2]]",dense_gamma_opt_asym,0.65977716122167,"dense 2^n, theta-independent polar"
+3,"[[8,4,2]]",rho_opt_asym,0.608974358974359,gamma_opt / gamma_tw
+3,Steane,dense_gamma_mw_X,3.93749975852598,"dense 2^n, W = I (min-weight table)"
+3,Steane,rho_opt_X,3,gamma_opt / gamma_tw
+3,Steane,dense_gamma_mw_Z,3.9374997437295,"dense 2^n, W = I (min-weight table)"
+3,Steane,rho_opt_Z,3,gamma_opt / gamma_tw
+3,Steane,dense_gamma_mw_Y,3.93749975783559,"dense 2^n, W = I (min-weight table)"
+3,Steane,rho_opt_Y,3,gamma_opt / gamma_tw
+3,Steane,dense_gamma_mw_XZ,1.96874998993439,"dense 2^n, W = I (min-weight table)"
+3,Steane,rho_opt_XZ,3,gamma_opt / gamma_tw
+3,Steane,dense_gamma_mw_XYZ,1.89583329373966,"dense 2^n, W = I (min-weight table)"
+3,Steane,rho_opt_XYZ,1.85714285714285,gamma_opt / gamma_tw
+3,Steane,dense_gamma_mw_asym,1.86342586013496,"dense 2^n, W = I (min-weight table)"
+3,Steane,rho_opt_asym,2.3469387755102,gamma_opt / gamma_tw
+4,Steane,opt_X,3.93731965544916,"optimal polar recovery, dense 2^7, pred 3.937500000"
+4,Steane,pred_X,3.9375,63/16 (nX^4+nY^4+nZ^4)
+4,Steane,opt_Y,3.93731906274881,"optimal polar recovery, dense 2^7, pred 3.937500000"
+4,Steane,pred_Y,3.9375,63/16 (nX^4+nY^4+nZ^4)
+4,Steane,opt_Z,3.93731673382158,"optimal polar recovery, dense 2^7, pred 3.937500000"
+4,Steane,pred_Z,3.9375,63/16 (nX^4+nY^4+nZ^4)
+4,Steane,opt_XY,1.96890391912127,"optimal polar recovery, dense 2^7, pred 1.968750000"
+4,Steane,pred_XY,1.96875,63/16 (nX^4+nY^4+nZ^4)
+4,Steane,opt_XZ,1.96882427847596,"optimal polar recovery, dense 2^7, pred 1.968750000"
+4,Steane,pred_XZ,1.96875,63/16 (nX^4+nY^4+nZ^4)
+4,Steane,opt_YZ,1.96891770568386,"optimal polar recovery, dense 2^7, pred 1.968750000"
+4,Steane,pred_YZ,1.96875,63/16 (nX^4+nY^4+nZ^4)
+4,Steane,opt_XYZ,1.31265676291258,"optimal polar recovery, dense 2^7, pred 1.312500000"
+4,Steane,pred_XYZ,1.3125,63/16 (nX^4+nY^4+nZ^4)
+4,Steane,opt_asym1,1.60428174859316,"optimal polar recovery, dense 2^7, pred 1.604166667"
+4,Steane,pred_asym1,1.60416666666667,63/16 (nX^4+nY^4+nZ^4)
+4,Steane,opt_asym2,1.6043207642937,"optimal polar recovery, dense 2^7, pred 1.604166667"
+4,Steane,pred_asym2,1.60416666666667,63/16 (nX^4+nY^4+nZ^4)
+4,Steane,perm_spread_XY,4.74510476658331e-05,(max-min)/max within the permutation class
+4,Steane,perm_spread_asym1,2.431913954408e-05,(max-min)/max within the permutation class
+4,Steane,opt_XYZ,1.31265676291258,21/16 = 1.3125
+4,Steane,opt_XY,1.96890391912127,63/32 = 1.96875
+4,Steane,opt_asym,1.60428174859316,77/48 = 1.604167
+4,Steane,opt_max_rel_err,0.000119438409584965,max relative deviation from 63/16 sum n^4 over all 9 axes
+4,Steane,mw_XY,2.625,"min-weight table: NOT symmetric, for contrast"
+4,Steane,mw_XYZ,1.89583333333333,"min-weight table: NOT symmetric, for contrast"
+4,Steane,mw_asym1,1.86342592592593,"min-weight table: NOT symmetric, for contrast"
+4,Steane,mw_over_pred_XYZ,1.44444444444444,13/9
+5,"[[8,4,2]]",n_multi_coset_sectors,2,sectors where a logical frame can act at all
+5,"[[8,4,2]]",n_depol_patterns,277,weight <= 2 in the 3-Pauli alphabet
+5,"[[8,4,2]]",one_minus_F_full_theta0,0.000566537791629668,"all 4^8 patterns, exact"
+5,"[[8,4,2]]",one_minus_F_trunc_theta0,0.000566537736131356,weight <= 2 patterns
+5,"[[8,4,2]]",one_minus_F_mw_th0,0.000566537736131356,"min-weight table, theta=0"
+5,"[[8,4,2]]",one_minus_F_optpauli_th0,0.000399989922026389,12 * p/3 = 4.000000e-04
+5,"[[8,4,2]]",floor_twelve_p_over_three,0.0004,12 uncorrectable weight-1 Paulis * p/3
+5,"[[8,4,2]]",one_minus_F_mw_f0.000000,0.000566537736131356,theta=0
+5,"[[8,4,2]]",one_minus_F_optpauli_f0.000000,0.000399989922026389,theta=0
+5,"[[8,4,2]]",one_minus_F_clifford_f0.000000,0.000591519686158076,theta=0
+5,"[[8,4,2]]",ratio_f0.000000,1.4788364745826,Clifford / optimal-Pauli
+5,"[[8,4,2]]",coherence_fraction_f0.000000,0,s^2/(p/3+s^2)
+5,"[[8,4,2]]",theta_f0.000000,0,
+5,"[[8,4,2]]",one_minus_F_mw_f0.050000,0.000571798804173684,theta=0.00264906549
+5,"[[8,4,2]]",one_minus_F_optpauli_f0.050000,0.000405253152181873,theta=0.00264906549
+5,"[[8,4,2]]",one_minus_F_clifford_f0.050000,0.000594589313303334,theta=0.00264906549
+5,"[[8,4,2]]",ratio_f0.050000,1.46720465985787,Clifford / optimal-Pauli
+5,"[[8,4,2]]",coherence_fraction_f0.050000,0.05,s^2/(p/3+s^2)
+5,"[[8,4,2]]",theta_f0.050000,0.00264906548871103,
+5,"[[8,4,2]]",one_minus_F_mw_f0.100000,0.000577644471375094,theta=0.00384900417
+5,"[[8,4,2]]",one_minus_F_optpauli_f0.100000,0.000411101221702515,theta=0.00384900417
+5,"[[8,4,2]]",one_minus_F_clifford_f0.100000,0.000598000096671171,theta=0.00384900417
+5,"[[8,4,2]]",ratio_f0.100000,1.45462982132391,Clifford / optimal-Pauli
+5,"[[8,4,2]]",coherence_fraction_f0.100000,0.1,s^2/(p/3+s^2)
+5,"[[8,4,2]]",theta_f0.100000,0.0038490041705285,
+5,"[[8,4,2]]",one_minus_F_mw_f0.166667,0.000586529958183091,theta=0.00516398353
+5,"[[8,4,2]]",one_minus_F_optpauli_f0.166667,0.000419990359977862,theta=0.00516398353
+5,"[[8,4,2]]",one_minus_F_clifford_f0.166667,0.000603184661853394,theta=0.00516398353
+5,"[[8,4,2]]",ratio_f0.166667,1.43618692077882,Clifford / optimal-Pauli
+5,"[[8,4,2]]",coherence_fraction_f0.166667,0.166666666666667,s^2/(p/3+s^2)
+5,"[[8,4,2]]",theta_f0.166667,0.00516398353271354,
+5,"[[8,4,2]]",one_minus_F_mw_f0.250000,0.000599858352745897,theta=0.00666667901
+5,"[[8,4,2]]",one_minus_F_optpauli_f0.250000,0.000433324231611576,theta=0.00666667901
+5,"[[8,4,2]]",one_minus_F_clifford_f0.250000,0.00061096190423665,theta=0.00666667901
+5,"[[8,4,2]]",ratio_f0.250000,1.40994170107779,Clifford / optimal-Pauli
+5,"[[8,4,2]]",coherence_fraction_f0.250000,0.25,s^2/(p/3+s^2)
+5,"[[8,4,2]]",theta_f0.250000,0.00666667901240741,
+5,"[[8,4,2]]",one_minus_F_mw_f0.400000,0.000633180201834338,theta=0.00942812534
+5,"[[8,4,2]]",one_minus_F_optpauli_f0.400000,0.000466659772692335,theta=0.00942812534
+5,"[[8,4,2]]",one_minus_F_clifford_f0.400000,0.000630407081686485,theta=0.00942812534
+5,"[[8,4,2]]",ratio_f0.400000,1.35089227436389,Clifford / optimal-Pauli
+5,"[[8,4,2]]",coherence_fraction_f0.400000,0.4,s^2/(p/3+s^2)
+5,"[[8,4,2]]",theta_f0.400000,0.00942812533502322,
+5,"[[8,4,2]]",one_minus_F_mw_f0.600000,0.000716490214662135,theta=0.0141422535
+5,"[[8,4,2]]",one_minus_F_optpauli_f0.600000,0.000550004011219518,theta=0.0141422535
+5,"[[8,4,2]]",one_minus_F_clifford_f0.600000,0.000679032969759877,theta=0.0141422535
+5,"[[8,4,2]]",ratio_f0.600000,1.23459639549585,Clifford / optimal-Pauli
+5,"[[8,4,2]]",coherence_fraction_f0.600000,0.6,s^2/(p/3+s^2)
+5,"[[8,4,2]]",theta_f0.600000,0.0141422534775129,
+5,"[[8,4,2]]",one_minus_F_mw_f0.700000,0.000799807923829388,theta=0.0176385707
+5,"[[8,4,2]]",one_minus_F_optpauli_f0.700000,0.000633355939971048,theta=0.0176385707
+5,"[[8,4,2]]",one_minus_F_clifford_f0.700000,0.0007276773444953,theta=0.0176385707
+5,"[[8,4,2]]",ratio_f0.700000,1.14892321769109,Clifford / optimal-Pauli
+5,"[[8,4,2]]",coherence_fraction_f0.700000,0.7,s^2/(p/3+s^2)
+5,"[[8,4,2]]",theta_f0.700000,0.0176385707269419,
+5,"[[8,4,2]]",one_minus_F_mw_f0.750000,0.000866467629333512,theta=0.0200003333
+5,"[[8,4,2]]",one_minus_F_optpauli_f0.750000,0.000700043016740648,theta=0.0200003333
+5,"[[8,4,2]]",one_minus_F_clifford_f0.750000,0.000766606150147156,theta=0.0200003333
+5,"[[8,4,2]]",ratio_f0.750000,1.09508434741114,Clifford / optimal-Pauli
+5,"[[8,4,2]]",coherence_fraction_f0.750000,0.75,s^2/(p/3+s^2)
+5,"[[8,4,2]]",theta_f0.750000,0.0200003333483342,
+5,"[[8,4,2]]",one_minus_F_mw_f0.800000,0.000966466412169353,theta=0.023094524
+5,"[[8,4,2]]",one_minus_F_optpauli_f0.800000,0.000800082849138684,theta=0.023094524
+5,"[[8,4,2]]",one_minus_F_clifford_f0.800000,0.000825021526974779,theta=0.023094524
+5,"[[8,4,2]]",ratio_f0.800000,1.0311701192732,Clifford / optimal-Pauli
+5,"[[8,4,2]]",coherence_fraction_f0.800000,0.8,s^2/(p/3+s^2)
+5,"[[8,4,2]]",theta_f0.800000,0.0230945239986188,
+5,"[[8,4,2]]",one_minus_F_mw_f0.850000,0.00113315562886929,theta=0.0274882363
+5,"[[8,4,2]]",one_minus_F_optpauli_f0.850000,0.000966840462217289,theta=0.0274882363
+5,"[[8,4,2]]",one_minus_F_clifford_f0.850000,0.000922439575216175,theta=0.0274882363
+5,"[[8,4,2]]",ratio_f0.850000,0.954076304482244,Clifford / optimal-Pauli
+5,"[[8,4,2]]",coherence_fraction_f0.850000,0.85,s^2/(p/3+s^2)
+5,"[[8,4,2]]",theta_f0.850000,0.0274882362541695,
+5,"[[8,4,2]]",one_minus_F_mw_f0.900000,0.00146662609544246,theta=0.0346427484
+5,"[[8,4,2]]",one_minus_F_optpauli_f0.900000,0.00130044764823112,theta=0.0346427484
+5,"[[8,4,2]]",one_minus_F_clifford_f0.900000,0.00111749705339832,theta=0.0346427484
+5,"[[8,4,2]]",ratio_f0.900000,0.859317216589496,Clifford / optimal-Pauli
+5,"[[8,4,2]]",coherence_fraction_f0.900000,0.9,s^2/(p/3+s^2)
+5,"[[8,4,2]]",theta_f0.900000,0.0346427484360537,
+5,"[[8,4,2]]",one_minus_F_mw_f0.950000,0.00246777102990459,theta=0.0503375439
+5,"[[8,4,2]]",one_minus_F_optpauli_f0.950000,0.00230200215500864,theta=0.0503375439
+5,"[[8,4,2]]",one_minus_F_clifford_f0.950000,0.00170443666534696,theta=0.0503375439
+5,"[[8,4,2]]",ratio_f0.950000,0.740414886944603,Clifford / optimal-Pauli
+5,"[[8,4,2]]",coherence_fraction_f0.950000,0.95,s^2/(p/3+s^2)
+5,"[[8,4,2]]",theta_f0.950000,0.0503375439296584,
+5,"[[8,4,2]]",one_minus_F_mw_f0.990000,0.0105156300500699,theta=0.114954537
+5,"[[8,4,2]]",one_minus_F_optpauli_f0.990000,0.0103531062867274,theta=0.114954537
+5,"[[8,4,2]]",one_minus_F_clifford_f0.990000,0.00649408630463725,theta=0.114954537
+5,"[[8,4,2]]",ratio_f0.990000,0.627259696248134,Clifford / optimal-Pauli
+5,"[[8,4,2]]",coherence_fraction_f0.990000,0.99,s^2/(p/3+s^2)
+5,"[[8,4,2]]",theta_f0.990000,0.114954537142042,
+5,"[[8,4,2]]",f_dep_star_measured,0.82021570690056,Clifford/optimal-Pauli ratio crosses 1
+5,"[[8,4,2]]",f_dep_star_predicted,0.166666666666667,"1/6 (w = 1), the brief's prediction"

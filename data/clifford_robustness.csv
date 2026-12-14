@@ -1,0 +1,531 @@
+experiment,part,code,quantity,value
+clifford_robustness,A,842,f_star,0.166666666667
+clifford_robustness,A,842,f_star_exact,0.166666666667
+clifford_robustness,A,842,dense_f0.0000_alpha0.0000,3.000499630078e-04
+clifford_robustness,A,842,model_f0.0000_alpha0.0000,3.000000000000e-04
+clifford_robustness,A,842,dense_f0.0000_alpha1.0472,3.062955892577e-04
+clifford_robustness,A,842,model_f0.0000_alpha1.0472,3.062500000000e-04
+clifford_robustness,A,842,dense_f0.0000_alpha1.5708,3.125412155074e-04
+clifford_robustness,A,842,model_f0.0000_alpha1.5708,3.125000000000e-04
+clifford_robustness,A,842,dense_f0.0000_alpha2.0944,3.187868417572e-04
+clifford_robustness,A,842,model_f0.0000_alpha2.0944,3.187500000000e-04
+clifford_robustness,A,842,dense_f0.0000_alpha3.1416,3.250324680072e-04
+clifford_robustness,A,842,model_f0.0000_alpha3.1416,3.250000000000e-04
+clifford_robustness,A,842,dense_f0.1000_alpha0.0000,3.000445612101e-04
+clifford_robustness,A,842,model_f0.1000_alpha0.0000,3.000000000000e-04
+clifford_robustness,A,842,dense_f0.1000_alpha1.0472,3.025433363805e-04
+clifford_robustness,A,842,model_f0.1000_alpha1.0472,3.025000000000e-04
+clifford_robustness,A,842,dense_f0.1000_alpha1.5708,3.050421115506e-04
+clifford_robustness,A,842,model_f0.1000_alpha1.5708,3.050000000000e-04
+clifford_robustness,A,842,dense_f0.1000_alpha2.0944,3.075408867208e-04
+clifford_robustness,A,842,model_f0.1000_alpha2.0944,3.075000000000e-04
+clifford_robustness,A,842,dense_f0.1000_alpha3.1416,3.100396618921e-04
+clifford_robustness,A,842,model_f0.1000_alpha3.1416,3.100000000000e-04
+clifford_robustness,A,842,dense_f0.1667_alpha0.0000,3.000416269001e-04
+clifford_robustness,A,842,model_f0.1667_alpha0.0000,3.000000000000e-04
+clifford_robustness,A,842,dense_f0.1667_alpha1.0472,3.000423902699e-04
+clifford_robustness,A,842,model_f0.1667_alpha1.0472,3.000000000000e-04
+clifford_robustness,A,842,dense_f0.1667_alpha1.5708,3.000431536402e-04
+clifford_robustness,A,842,model_f0.1667_alpha1.5708,3.000000000000e-04
+clifford_robustness,A,842,dense_f0.1667_alpha2.0944,3.000439170100e-04
+clifford_robustness,A,842,model_f0.1667_alpha2.0944,3.000000000000e-04
+clifford_robustness,A,842,dense_f0.1667_alpha3.1416,3.000446803807e-04
+clifford_robustness,A,842,model_f0.1667_alpha3.1416,3.000000000000e-04
+clifford_robustness,A,842,dense_f0.2000_alpha0.0000,3.000403598125e-04
+clifford_robustness,A,842,model_f0.2000_alpha0.0000,3.000000000000e-04
+clifford_robustness,A,842,dense_f0.2000_alpha1.0472,2.987920839606e-04
+clifford_robustness,A,842,model_f0.2000_alpha1.0472,2.987500000000e-04
+clifford_robustness,A,842,dense_f0.2000_alpha1.5708,2.975438081090e-04
+clifford_robustness,A,842,model_f0.2000_alpha1.5708,2.975000000000e-04
+clifford_robustness,A,842,dense_f0.2000_alpha2.0944,2.962955322570e-04
+clifford_robustness,A,842,model_f0.2000_alpha2.0944,2.962500000000e-04
+clifford_robustness,A,842,dense_f0.2000_alpha3.1416,2.950472564054e-04
+clifford_robustness,A,842,model_f0.2000_alpha3.1416,2.950000000000e-04
+clifford_robustness,A,842,dense_f0.5000_alpha0.0000,3.000349580147e-04
+clifford_robustness,A,842,model_f0.5000_alpha0.0000,3.000000000000e-04
+clifford_robustness,A,842,dense_f0.5000_alpha1.0472,2.875443296876e-04
+clifford_robustness,A,842,model_f0.5000_alpha1.0472,2.875000000000e-04
+clifford_robustness,A,842,dense_f0.5000_alpha1.5708,2.750537013596e-04
+clifford_robustness,A,842,model_f0.5000_alpha1.5708,2.750000000000e-04
+clifford_robustness,A,842,dense_f0.5000_alpha2.0944,2.625630730325e-04
+clifford_robustness,A,842,model_f0.5000_alpha2.0944,2.625000000000e-04
+clifford_robustness,A,842,dense_f0.5000_alpha3.1416,2.500724447052e-04
+clifford_robustness,A,842,model_f0.5000_alpha3.1416,2.500000000000e-04
+clifford_robustness,A,842,dense_f0.8000_alpha0.0000,3.000403598127e-04
+clifford_robustness,A,842,model_f0.8000_alpha0.0000,3.000000000000e-04
+clifford_robustness,A,842,dense_f0.8000_alpha1.0472,2.763055804156e-04
+clifford_robustness,A,842,model_f0.8000_alpha1.0472,2.762500000000e-04
+clifford_robustness,A,842,dense_f0.8000_alpha1.5708,2.525708010184e-04
+clifford_robustness,A,842,model_f0.8000_alpha1.5708,2.525000000000e-04
+clifford_robustness,A,842,dense_f0.8000_alpha2.0944,2.288360216205e-04
+clifford_robustness,A,842,model_f0.8000_alpha2.0944,2.287500000000e-04
+clifford_robustness,A,842,dense_f0.8000_alpha3.1416,2.051012422235e-04
+clifford_robustness,A,842,model_f0.8000_alpha3.1416,2.050000000000e-04
+clifford_robustness,A,842,dense_f1.0000_alpha0.0000,3.000499630084e-04
+clifford_robustness,A,842,model_f1.0000_alpha0.0000,3.000000000000e-04
+clifford_robustness,A,842,dense_f1.0000_alpha1.0472,2.688180840088e-04
+clifford_robustness,A,842,model_f1.0000_alpha1.0472,2.687500000000e-04
+clifford_robustness,A,842,dense_f1.0000_alpha1.5708,2.375862050092e-04
+clifford_robustness,A,842,model_f1.0000_alpha1.5708,2.375000000000e-04
+clifford_robustness,A,842,dense_f1.0000_alpha2.0944,2.063543260097e-04
+clifford_robustness,A,842,model_f1.0000_alpha2.0944,2.062500000000e-04
+clifford_robustness,A,842,dense_f1.0000_alpha3.1416,1.751224470101e-04
+clifford_robustness,A,842,model_f1.0000_alpha3.1416,1.750000000000e-04
+clifford_robustness,A,842,dense_max_rel_dev,6.992079668465e-04
+clifford_robustness,A,842,affine_max_residual,2.710505431214e-19
+clifford_robustness,A,"BB[[18,4,4]]",f_star,0.408248290464
+clifford_robustness,A,"BB[[18,4,4]]",f_star_exact,0.408248290464
+clifford_robustness,A,"BB[[18,4,4]]",branch_rho_f0.000000,1.125000000000e+00
+clifford_robustness,A,"BB[[18,4,4]]",model_rho_f0.000000,1.125000000000e+00
+clifford_robustness,A,"BB[[18,4,4]]",branch_rho_f0.200000,1.094970451173e+00
+clifford_robustness,A,"BB[[18,4,4]]",model_rho_f0.200000,1.095035040841e+00
+clifford_robustness,A,"BB[[18,4,4]]",branch_rho_f0.408248,1.000032276600e+00
+clifford_robustness,A,"BB[[18,4,4]]",model_rho_f0.408248,1.000048318076e+00
+clifford_robustness,A,"BB[[18,4,4]]",branch_rho_f0.500000,9.375870295270e-01
+clifford_robustness,A,"BB[[18,4,4]]",model_rho_f0.500000,9.375468767579e-01
+clifford_robustness,A,"BB[[18,4,4]]",branch_rho_f0.600000,8.551618414882e-01
+clifford_robustness,A,"BB[[18,4,4]]",model_rho_f0.600000,8.550410414775e-01
+clifford_robustness,A,"BB[[18,4,4]]",branch_rho_f1.000000,3.755664220680e-01
+clifford_robustness,A,"BB[[18,4,4]]",model_rho_f1.000000,3.750000000000e-01
+clifford_robustness,A,"BB[[18,4,4]]",branch_max_rel_dev_ptot1e-4,1.508180802986e-03
+clifford_robustness,A,"BB[[18,4,4]]",branch_max_rel_dev_ptot1e-5,1.508561283709e-04
+clifford_robustness,A,"BB[[18,4,4]]",branch_clifford_wins_f0.30,0
+clifford_robustness,A,"BB[[18,4,4]]",branch_clifford_wins_f0.50,1
+clifford_robustness,A,842,n_three_coset_sectors,1
+clifford_robustness,A,842,pair_overlap_hist,"[(0, 1)]"
+clifford_robustness,A,842,f_star,0.166666666667
+clifford_robustness,A,842,c0,0.593750000000
+clifford_robustness,A,842,d0,0.156250000000
+clifford_robustness,A,842,c1,0.781250000000
+clifford_robustness,A,842,d1,-0.031250000000
+clifford_robustness,A,842,gamma_opt,0.437500000000
+clifford_robustness,A,842,gamma_pauli,0.750000000000
+clifford_robustness,A,842,loss_pauli_f0.0,3.000000000000e-04
+clifford_robustness,A,842,loss_walsh_f0.0,3.250000000000e-04
+clifford_robustness,A,842,loss_pauli_f0.05,3.000000000000e-04
+clifford_robustness,A,842,loss_walsh_f0.05,3.175000000000e-04
+clifford_robustness,A,842,loss_pauli_f0.1,3.000000000000e-04
+clifford_robustness,A,842,loss_walsh_f0.1,3.100000000000e-04
+clifford_robustness,A,842,loss_pauli_f0.15,3.000000000000e-04
+clifford_robustness,A,842,loss_walsh_f0.15,3.025000000000e-04
+clifford_robustness,A,842,loss_pauli_f0.2,3.000000000000e-04
+clifford_robustness,A,842,loss_walsh_f0.2,2.950000000000e-04
+clifford_robustness,A,842,loss_pauli_f0.25,3.000000000000e-04
+clifford_robustness,A,842,loss_walsh_f0.25,2.875000000000e-04
+clifford_robustness,A,842,loss_pauli_f0.3,3.000000000000e-04
+clifford_robustness,A,842,loss_walsh_f0.3,2.800000000000e-04
+clifford_robustness,A,842,loss_pauli_f0.35,3.000000000000e-04
+clifford_robustness,A,842,loss_walsh_f0.35,2.725000000000e-04
+clifford_robustness,A,842,loss_pauli_f0.4,3.000000000000e-04
+clifford_robustness,A,842,loss_walsh_f0.4,2.650000000000e-04
+clifford_robustness,A,842,loss_pauli_f0.45,3.000000000000e-04
+clifford_robustness,A,842,loss_walsh_f0.45,2.575000000000e-04
+clifford_robustness,A,842,loss_pauli_f0.5,3.000000000000e-04
+clifford_robustness,A,842,loss_walsh_f0.5,2.500000000000e-04
+clifford_robustness,A,842,loss_pauli_f0.55,3.000000000000e-04
+clifford_robustness,A,842,loss_walsh_f0.55,2.425000000000e-04
+clifford_robustness,A,842,loss_pauli_f0.6,3.000000000000e-04
+clifford_robustness,A,842,loss_walsh_f0.6,2.350000000000e-04
+clifford_robustness,A,842,loss_pauli_f0.65,3.000000000000e-04
+clifford_robustness,A,842,loss_walsh_f0.65,2.275000000000e-04
+clifford_robustness,A,842,loss_pauli_f0.7,3.000000000000e-04
+clifford_robustness,A,842,loss_walsh_f0.7,2.200000000000e-04
+clifford_robustness,A,842,loss_pauli_f0.75,3.000000000000e-04
+clifford_robustness,A,842,loss_walsh_f0.75,2.125000000000e-04
+clifford_robustness,A,842,loss_pauli_f0.8,3.000000000000e-04
+clifford_robustness,A,842,loss_walsh_f0.8,2.050000000000e-04
+clifford_robustness,A,842,loss_pauli_f0.85,3.000000000000e-04
+clifford_robustness,A,842,loss_walsh_f0.85,1.975000000000e-04
+clifford_robustness,A,842,loss_pauli_f0.9,3.000000000000e-04
+clifford_robustness,A,842,loss_walsh_f0.9,1.900000000000e-04
+clifford_robustness,A,842,loss_pauli_f0.95,3.000000000000e-04
+clifford_robustness,A,842,loss_walsh_f0.95,1.825000000000e-04
+clifford_robustness,A,842,loss_pauli_f1.0,3.000000000000e-04
+clifford_robustness,A,842,loss_walsh_f1.0,1.750000000000e-04
+clifford_robustness,A,842,rho_opt_f0.0,1.083333333333
+clifford_robustness,A,842,rho_pauli_f0.0,1.000000000000
+clifford_robustness,A,842,rho_opt_f0.1,1.033342633417
+clifford_robustness,A,842,rho_pauli_f0.1,1.000009000081
+clifford_robustness,A,842,rho_opt_f0.2,0.983349066918
+clifford_robustness,A,842,rho_pauli_f0.2,1.000016000256
+clifford_robustness,A,842,rho_opt_f0.3,0.933352933745
+clifford_robustness,A,842,rho_pauli_f0.3,1.000021000441
+clifford_robustness,A,842,rho_opt_f0.4,0.883354533842
+clifford_robustness,A,842,rho_pauli_f0.4,1.000024000576
+clifford_robustness,A,842,rho_opt_f0.5,0.833354167188
+clifford_robustness,A,842,rho_pauli_f0.5,1.000025000625
+clifford_robustness,A,842,rho_opt_f0.6,0.783352133785
+clifford_robustness,A,842,rho_pauli_f0.6,1.000024000576
+clifford_robustness,A,842,rho_opt_f0.7,0.733348733657
+clifford_robustness,A,842,rho_pauli_f0.7,1.000021000441
+clifford_robustness,A,842,rho_opt_f0.8,0.683344266842
+clifford_robustness,A,842,rho_pauli_f0.8,1.000016000256
+clifford_robustness,A,842,rho_opt_f0.9,0.633339033385
+clifford_robustness,A,842,rho_pauli_f0.9,1.000009000081
+clifford_robustness,A,842,rho_opt_f1.0,0.583333333333
+clifford_robustness,A,842,rho_pauli_f1.0,1.000000000000
+clifford_robustness,A,"BB[[18,4,4]]",n_three_coset_sectors,45
+clifford_robustness,A,"BB[[18,4,4]]",pair_overlap_hist,"[(0, 45)]"
+clifford_robustness,A,"BB[[18,4,4]]",f_star,0.408248290464
+clifford_robustness,A,"BB[[18,4,4]]",c0,3.867187500000
+clifford_robustness,A,"BB[[18,4,4]]",d0,1.757812500000
+clifford_robustness,A,"BB[[18,4,4]]",c1,5.976562500000
+clifford_robustness,A,"BB[[18,4,4]]",d1,-0.351562500000
+clifford_robustness,A,"BB[[18,4,4]]",gamma_opt,2.109375000000
+clifford_robustness,A,"BB[[18,4,4]]",gamma_pauli,5.625000000000
+clifford_robustness,A,"BB[[18,4,4]]",loss_pauli_f0.0,9.000000000000e-07
+clifford_robustness,A,"BB[[18,4,4]]",loss_walsh_f0.0,1.012500000000e-06
+clifford_robustness,A,"BB[[18,4,4]]",loss_pauli_f0.05,9.000000000000e-07
+clifford_robustness,A,"BB[[18,4,4]]",loss_walsh_f0.05,1.010812500000e-06
+clifford_robustness,A,"BB[[18,4,4]]",loss_pauli_f0.1,9.000000000000e-07
+clifford_robustness,A,"BB[[18,4,4]]",loss_walsh_f0.1,1.005750000000e-06
+clifford_robustness,A,"BB[[18,4,4]]",loss_pauli_f0.15,9.000000000000e-07
+clifford_robustness,A,"BB[[18,4,4]]",loss_walsh_f0.15,9.973125000000e-07
+clifford_robustness,A,"BB[[18,4,4]]",loss_pauli_f0.2,9.000000000000e-07
+clifford_robustness,A,"BB[[18,4,4]]",loss_walsh_f0.2,9.855000000000e-07
+clifford_robustness,A,"BB[[18,4,4]]",loss_pauli_f0.25,9.000000000000e-07
+clifford_robustness,A,"BB[[18,4,4]]",loss_walsh_f0.25,9.703125000000e-07
+clifford_robustness,A,"BB[[18,4,4]]",loss_pauli_f0.3,9.000000000000e-07
+clifford_robustness,A,"BB[[18,4,4]]",loss_walsh_f0.3,9.517500000000e-07
+clifford_robustness,A,"BB[[18,4,4]]",loss_pauli_f0.35,9.000000000000e-07
+clifford_robustness,A,"BB[[18,4,4]]",loss_walsh_f0.35,9.298125000000e-07
+clifford_robustness,A,"BB[[18,4,4]]",loss_pauli_f0.4,9.000000000000e-07
+clifford_robustness,A,"BB[[18,4,4]]",loss_walsh_f0.4,9.045000000000e-07
+clifford_robustness,A,"BB[[18,4,4]]",loss_pauli_f0.45,9.000000000000e-07
+clifford_robustness,A,"BB[[18,4,4]]",loss_walsh_f0.45,8.758125000000e-07
+clifford_robustness,A,"BB[[18,4,4]]",loss_pauli_f0.5,9.000000000000e-07
+clifford_robustness,A,"BB[[18,4,4]]",loss_walsh_f0.5,8.437500000000e-07
+clifford_robustness,A,"BB[[18,4,4]]",loss_pauli_f0.55,9.000000000000e-07
+clifford_robustness,A,"BB[[18,4,4]]",loss_walsh_f0.55,8.083125000000e-07
+clifford_robustness,A,"BB[[18,4,4]]",loss_pauli_f0.6,9.000000000000e-07
+clifford_robustness,A,"BB[[18,4,4]]",loss_walsh_f0.6,7.695000000000e-07
+clifford_robustness,A,"BB[[18,4,4]]",loss_pauli_f0.65,9.000000000000e-07
+clifford_robustness,A,"BB[[18,4,4]]",loss_walsh_f0.65,7.273125000000e-07
+clifford_robustness,A,"BB[[18,4,4]]",loss_pauli_f0.7,9.000000000000e-07
+clifford_robustness,A,"BB[[18,4,4]]",loss_walsh_f0.7,6.817500000000e-07
+clifford_robustness,A,"BB[[18,4,4]]",loss_pauli_f0.75,9.000000000000e-07
+clifford_robustness,A,"BB[[18,4,4]]",loss_walsh_f0.75,6.328125000000e-07
+clifford_robustness,A,"BB[[18,4,4]]",loss_pauli_f0.8,9.000000000000e-07
+clifford_robustness,A,"BB[[18,4,4]]",loss_walsh_f0.8,5.805000000000e-07
+clifford_robustness,A,"BB[[18,4,4]]",loss_pauli_f0.85,9.000000000000e-07
+clifford_robustness,A,"BB[[18,4,4]]",loss_walsh_f0.85,5.248125000000e-07
+clifford_robustness,A,"BB[[18,4,4]]",loss_pauli_f0.9,9.000000000000e-07
+clifford_robustness,A,"BB[[18,4,4]]",loss_walsh_f0.9,4.657500000000e-07
+clifford_robustness,A,"BB[[18,4,4]]",loss_pauli_f0.95,9.000000000000e-07
+clifford_robustness,A,"BB[[18,4,4]]",loss_walsh_f0.95,4.033125000000e-07
+clifford_robustness,A,"BB[[18,4,4]]",loss_pauli_f1.0,9.000000000000e-07
+clifford_robustness,A,"BB[[18,4,4]]",loss_walsh_f1.0,3.375000000000e-07
+clifford_robustness,A,"BB[[18,4,4]]",rho_opt_f0.0,1.125000000000
+clifford_robustness,A,"BB[[18,4,4]]",rho_pauli_f0.0,1.000000000000
+clifford_robustness,A,"BB[[18,4,4]]",rho_opt_f0.1,1.117520115272
+clifford_robustness,A,"BB[[18,4,4]]",rho_pauli_f0.1,1.000018000243
+clifford_robustness,A,"BB[[18,4,4]]",rho_opt_f0.2,1.095035040841
+clifford_robustness,A,"BB[[18,4,4]]",rho_pauli_f0.2,1.000032000768
+clifford_robustness,A,"BB[[18,4,4]]",rho_opt_f0.3,1.057544416399
+clifford_robustness,A,"BB[[18,4,4]]",rho_pauli_f0.3,1.000042001323
+clifford_robustness,A,"BB[[18,4,4]]",rho_opt_f0.4,1.005048241737
+clifford_robustness,A,"BB[[18,4,4]]",rho_pauli_f0.4,1.000048001728
+clifford_robustness,A,"BB[[18,4,4]]",rho_opt_f0.5,0.937546876758
+clifford_robustness,A,"BB[[18,4,4]]",rho_pauli_f0.5,1.000050001875
+clifford_robustness,A,"BB[[18,4,4]]",rho_opt_f0.6,0.855041041477
+clifford_robustness,A,"BB[[18,4,4]]",rho_pauli_f0.6,1.000048001728
+clifford_robustness,A,"BB[[18,4,4]]",rho_opt_f0.7,0.757531816002
+clifford_robustness,A,"BB[[18,4,4]]",rho_pauli_f0.7,1.000042001323
+clifford_robustness,A,"BB[[18,4,4]]",rho_opt_f0.8,0.645020640495
+clifford_robustness,A,"BB[[18,4,4]]",rho_pauli_f0.8,1.000032000768
+clifford_robustness,A,"BB[[18,4,4]]",rho_opt_f0.9,0.517509315126
+clifford_robustness,A,"BB[[18,4,4]]",rho_pauli_f0.9,1.000018000243
+clifford_robustness,A,"BB[[18,4,4]]",rho_opt_f1.0,0.375000000000
+clifford_robustness,A,"BB[[18,4,4]]",rho_pauli_f1.0,1.000000000000
+clifford_robustness,A,"IBM BB[[72,12,6]]",n_three_coset_sectors,96
+clifford_robustness,A,"IBM BB[[72,12,6]]",pair_overlap_hist,"[(0, 96)]"
+clifford_robustness,A,"IBM BB[[72,12,6]]",f_star,0.550321208149
+clifford_robustness,A,"IBM BB[[72,12,6]]",c0,10.687500000000
+clifford_robustness,A,"IBM BB[[72,12,6]]",d0,0.937500000000
+clifford_robustness,A,"IBM BB[[72,12,6]]",c1,11.812500000000
+clifford_robustness,A,"IBM BB[[72,12,6]]",d1,-0.187500000000
+clifford_robustness,A,"IBM BB[[72,12,6]]",gamma_opt,9.750000000000
+clifford_robustness,A,"IBM BB[[72,12,6]]",gamma_pauli,11.625000000000
+clifford_robustness,A,"IBM BB[[72,12,6]]",loss_pauli_f0.0,7.440000000000e-10
+clifford_robustness,A,"IBM BB[[72,12,6]]",loss_walsh_f0.0,7.680000000000e-10
+clifford_robustness,A,"IBM BB[[72,12,6]]",loss_pauli_f0.05,7.440000000000e-10
+clifford_robustness,A,"IBM BB[[72,12,6]]",loss_walsh_f0.05,7.679820000000e-10
+clifford_robustness,A,"IBM BB[[72,12,6]]",loss_pauli_f0.1,7.440000000000e-10
+clifford_robustness,A,"IBM BB[[72,12,6]]",loss_walsh_f0.1,7.678560000000e-10
+clifford_robustness,A,"IBM BB[[72,12,6]]",loss_pauli_f0.15,7.440000000000e-10
+clifford_robustness,A,"IBM BB[[72,12,6]]",loss_walsh_f0.15,7.675140000000e-10
+clifford_robustness,A,"IBM BB[[72,12,6]]",loss_pauli_f0.2,7.440000000000e-10
+clifford_robustness,A,"IBM BB[[72,12,6]]",loss_walsh_f0.2,7.668480000000e-10
+clifford_robustness,A,"IBM BB[[72,12,6]]",loss_pauli_f0.25,7.440000000000e-10
+clifford_robustness,A,"IBM BB[[72,12,6]]",loss_walsh_f0.25,7.657500000000e-10
+clifford_robustness,A,"IBM BB[[72,12,6]]",loss_pauli_f0.3,7.440000000000e-10
+clifford_robustness,A,"IBM BB[[72,12,6]]",loss_walsh_f0.3,7.641120000000e-10
+clifford_robustness,A,"IBM BB[[72,12,6]]",loss_pauli_f0.35,7.440000000000e-10
+clifford_robustness,A,"IBM BB[[72,12,6]]",loss_walsh_f0.35,7.618260000000e-10
+clifford_robustness,A,"IBM BB[[72,12,6]]",loss_pauli_f0.4,7.440000000000e-10
+clifford_robustness,A,"IBM BB[[72,12,6]]",loss_walsh_f0.4,7.587840000000e-10
+clifford_robustness,A,"IBM BB[[72,12,6]]",loss_pauli_f0.45,7.440000000000e-10
+clifford_robustness,A,"IBM BB[[72,12,6]]",loss_walsh_f0.45,7.548780000000e-10
+clifford_robustness,A,"IBM BB[[72,12,6]]",loss_pauli_f0.5,7.440000000000e-10
+clifford_robustness,A,"IBM BB[[72,12,6]]",loss_walsh_f0.5,7.500000000000e-10
+clifford_robustness,A,"IBM BB[[72,12,6]]",loss_pauli_f0.55,7.440000000000e-10
+clifford_robustness,A,"IBM BB[[72,12,6]]",loss_walsh_f0.55,7.440420000000e-10
+clifford_robustness,A,"IBM BB[[72,12,6]]",loss_pauli_f0.6,7.440000000000e-10
+clifford_robustness,A,"IBM BB[[72,12,6]]",loss_walsh_f0.6,7.368960000000e-10
+clifford_robustness,A,"IBM BB[[72,12,6]]",loss_pauli_f0.65,7.440000000000e-10
+clifford_robustness,A,"IBM BB[[72,12,6]]",loss_walsh_f0.65,7.284540000000e-10
+clifford_robustness,A,"IBM BB[[72,12,6]]",loss_pauli_f0.7,7.440000000000e-10
+clifford_robustness,A,"IBM BB[[72,12,6]]",loss_walsh_f0.7,7.186080000000e-10
+clifford_robustness,A,"IBM BB[[72,12,6]]",loss_pauli_f0.75,7.440000000000e-10
+clifford_robustness,A,"IBM BB[[72,12,6]]",loss_walsh_f0.75,7.072500000000e-10
+clifford_robustness,A,"IBM BB[[72,12,6]]",loss_pauli_f0.8,7.440000000000e-10
+clifford_robustness,A,"IBM BB[[72,12,6]]",loss_walsh_f0.8,6.942720000000e-10
+clifford_robustness,A,"IBM BB[[72,12,6]]",loss_pauli_f0.85,7.440000000000e-10
+clifford_robustness,A,"IBM BB[[72,12,6]]",loss_walsh_f0.85,6.795660000000e-10
+clifford_robustness,A,"IBM BB[[72,12,6]]",loss_pauli_f0.9,7.440000000000e-10
+clifford_robustness,A,"IBM BB[[72,12,6]]",loss_walsh_f0.9,6.630240000000e-10
+clifford_robustness,A,"IBM BB[[72,12,6]]",loss_pauli_f0.95,7.440000000000e-10
+clifford_robustness,A,"IBM BB[[72,12,6]]",loss_walsh_f0.95,6.445380000000e-10
+clifford_robustness,A,"IBM BB[[72,12,6]]",loss_pauli_f1.0,7.440000000000e-10
+clifford_robustness,A,"IBM BB[[72,12,6]]",loss_walsh_f1.0,6.240000000000e-10
+clifford_robustness,A,"IBM BB[[72,12,6]]",rho_opt_f0.0,1.032258064516
+clifford_robustness,A,"IBM BB[[72,12,6]]",rho_pauli_f0.0,1.000000000000
+clifford_robustness,A,"IBM BB[[72,12,6]]",rho_opt_f0.1,1.032092382373
+clifford_robustness,A,"IBM BB[[72,12,6]]",rho_pauli_f0.1,1.000027000486
+clifford_robustness,A,"IBM BB[[72,12,6]]",rho_opt_f0.2,1.030759153067
+clifford_robustness,A,"IBM BB[[72,12,6]]",rho_pauli_f0.2,1.000048001536
+clifford_robustness,A,"IBM BB[[72,12,6]]",rho_opt_f0.3,1.027096963814
+clifford_robustness,A,"IBM BB[[72,12,6]]",rho_pauli_f0.3,1.000063002646
+clifford_robustness,A,"IBM BB[[72,12,6]]",rho_opt_f0.4,1.019944401976
+clifford_robustness,A,"IBM BB[[72,12,6]]",rho_pauli_f0.4,1.000072003456
+clifford_robustness,A,"IBM BB[[72,12,6]]",rho_opt_f0.5,1.008140124748
+clifford_robustness,A,"IBM BB[[72,12,6]]",rho_pauli_f0.5,1.000075003750
+clifford_robustness,A,"IBM BB[[72,12,6]]",rho_opt_f0.6,0.990522928842
+clifford_robustness,A,"IBM BB[[72,12,6]]",rho_pauli_f0.6,1.000072003456
+clifford_robustness,A,"IBM BB[[72,12,6]]",rho_opt_f0.7,0.965931820169
+clifford_robustness,A,"IBM BB[[72,12,6]]",rho_pauli_f0.7,1.000063002646
+clifford_robustness,A,"IBM BB[[72,12,6]]",rho_opt_f0.8,0.933206083498
+clifford_robustness,A,"IBM BB[[72,12,6]]",rho_pauli_f0.8,1.000048001536
+clifford_robustness,A,"IBM BB[[72,12,6]]",rho_opt_f0.9,0.891185352111
+clifford_robustness,A,"IBM BB[[72,12,6]]",rho_pauli_f0.9,1.000027000486
+clifford_robustness,A,"IBM BB[[72,12,6]]",rho_opt_f1.0,0.838709677419
+clifford_robustness,A,"IBM BB[[72,12,6]]",rho_pauli_f1.0,1.000000000000
+clifford_robustness,B,842,gamma_opt_ref,0.437500000000
+clifford_robustness,B,842,gamma_tw_ref,0.750000000000
+clifford_robustness,B,842,multi_coset_sectors,2
+clifford_robustness,B,842,two_coset_sectors,1
+clifford_robustness,B,842,three_coset_sectors,1
+clifford_robustness,B,842,triples_total,5
+clifford_robustness,B,842,fast_uniform_vs_gamma_ratio,1.903239470786e-16
+clifford_robustness,B,842,gamma_ratio_ref,5.833333333333e-01
+clifford_robustness,B,842,fast_vs_independent_hetero,0.000000000000e+00
+clifford_robustness,B,842,rho_mean_sigma0.0,0.583333333333
+clifford_robustness,B,842,rho_median_sigma0.0,0.583333333333
+clifford_robustness,B,842,rho_p10_sigma0.0,0.583333333333
+clifford_robustness,B,842,rho_p90_sigma0.0,0.583333333333
+clifford_robustness,B,842,rho_min_sigma0.0,0.583333333333
+clifford_robustness,B,842,rho_max_sigma0.0,0.583333333333
+clifford_robustness,B,842,rho_tri_mean_sigma0.0,1.000000000000
+clifford_robustness,B,842,rho_tri_median_sigma0.0,1.000000000000
+clifford_robustness,B,842,rho_mean_sigma0.0_signed,1.096666666667
+clifford_robustness,B,842,rho_median_sigma0.0_signed,1.250000000000
+clifford_robustness,B,842,rho_p10_sigma0.0_signed,0.583333333333
+clifford_robustness,B,842,rho_p90_sigma0.0_signed,1.250000000000
+clifford_robustness,B,842,rho_min_sigma0.0_signed,0.583333333333
+clifford_robustness,B,842,rho_max_sigma0.0_signed,1.250000000000
+clifford_robustness,B,842,rho_tri_mean_sigma0.0_signed,0.230000000000
+clifford_robustness,B,842,rho_tri_median_sigma0.0_signed,0.000000000000
+clifford_robustness,B,842,rho_mean_sigma0.1,0.606169471307
+clifford_robustness,B,842,rho_median_sigma0.1,0.606920319640
+clifford_robustness,B,842,rho_p10_sigma0.1,0.559821479237
+clifford_robustness,B,842,rho_p90_sigma0.1,0.660320369669
+clifford_robustness,B,842,rho_min_sigma0.1,0.507032280597
+clifford_robustness,B,842,rho_max_sigma0.1,0.714005323101
+clifford_robustness,B,842,rho_tri_mean_sigma0.1,1.000000000000
+clifford_robustness,B,842,rho_tri_median_sigma0.1,1.000000000000
+clifford_robustness,B,842,rho_mean_sigma0.1_signed,1.140608755117
+clifford_robustness,B,842,rho_median_sigma0.1_signed,1.301669886191
+clifford_robustness,B,842,rho_p10_sigma0.1_signed,0.592132401608
+clifford_robustness,B,842,rho_p90_sigma0.1_signed,1.402115383649
+clifford_robustness,B,842,rho_min_sigma0.1_signed,0.542035324901
+clifford_robustness,B,842,rho_max_sigma0.1_signed,1.601051869168
+clifford_robustness,B,842,rho_tri_mean_sigma0.1_signed,0.270000000000
+clifford_robustness,B,842,rho_tri_median_sigma0.1_signed,0.000000000000
+clifford_robustness,B,842,rho_mean_sigma0.2,0.650245618057
+clifford_robustness,B,842,rho_median_sigma0.2,0.641543042646
+clifford_robustness,B,842,rho_p10_sigma0.2,0.550478614372
+clifford_robustness,B,842,rho_p90_sigma0.2,0.771729285172
+clifford_robustness,B,842,rho_min_sigma0.2,0.481040901404
+clifford_robustness,B,842,rho_max_sigma0.2,0.924160587545
+clifford_robustness,B,842,rho_tri_mean_sigma0.2,1.000000000000
+clifford_robustness,B,842,rho_tri_median_sigma0.2,1.000000000000
+clifford_robustness,B,842,rho_mean_sigma0.2_signed,1.268131987951
+clifford_robustness,B,842,rho_median_sigma0.2_signed,1.373023536864
+clifford_robustness,B,842,rho_p10_sigma0.2_signed,0.625319958148
+clifford_robustness,B,842,rho_p90_sigma0.2_signed,1.609401823915
+clifford_robustness,B,842,rho_min_sigma0.2_signed,0.457978896162
+clifford_robustness,B,842,rho_max_sigma0.2_signed,2.577750909997
+clifford_robustness,B,842,rho_tri_mean_sigma0.2_signed,0.240000000000
+clifford_robustness,B,842,rho_tri_median_sigma0.2_signed,0.000000000000
+clifford_robustness,B,842,rho_mean_sigma0.3,0.747522746180
+clifford_robustness,B,842,rho_median_sigma0.3,0.699660555682
+clifford_robustness,B,842,rho_p10_sigma0.3,0.555145945143
+clifford_robustness,B,842,rho_p90_sigma0.3,1.004765122043
+clifford_robustness,B,842,rho_min_sigma0.3,0.474396060915
+clifford_robustness,B,842,rho_max_sigma0.3,1.707106165898
+clifford_robustness,B,842,rho_tri_mean_sigma0.3,0.890000000000
+clifford_robustness,B,842,rho_tri_median_sigma0.3,1.000000000000
+clifford_robustness,B,842,rho_mean_sigma0.3_signed,1.394674764723
+clifford_robustness,B,842,rho_median_sigma0.3_signed,1.417534020201
+clifford_robustness,B,842,rho_p10_sigma0.3_signed,0.676249329687
+clifford_robustness,B,842,rho_p90_sigma0.3_signed,1.940684198284
+clifford_robustness,B,842,rho_min_sigma0.3_signed,0.412683616144
+clifford_robustness,B,842,rho_max_sigma0.3_signed,2.640989318466
+clifford_robustness,B,842,rho_tri_mean_sigma0.3_signed,0.215000000000
+clifford_robustness,B,842,rho_tri_median_sigma0.3_signed,0.000000000000
+clifford_robustness,B,"BB[[18,4,4]]",gamma_opt_ref,2.109375000000
+clifford_robustness,B,"BB[[18,4,4]]",gamma_tw_ref,5.625000000000
+clifford_robustness,B,"BB[[18,4,4]]",multi_coset_sectors,45
+clifford_robustness,B,"BB[[18,4,4]]",two_coset_sectors,0
+clifford_robustness,B,"BB[[18,4,4]]",three_coset_sectors,45
+clifford_robustness,B,"BB[[18,4,4]]",triples_total,135
+clifford_robustness,B,"BB[[18,4,4]]",fast_uniform_vs_gamma_ratio,1.480297366167e-15
+clifford_robustness,B,"BB[[18,4,4]]",gamma_ratio_ref,3.750000000000e-01
+clifford_robustness,B,"BB[[18,4,4]]",fast_vs_independent_hetero,2.843972715482e-16
+clifford_robustness,B,"BB[[18,4,4]]",rho_mean_sigma0.0,0.375000000000
+clifford_robustness,B,"BB[[18,4,4]]",rho_median_sigma0.0,0.375000000000
+clifford_robustness,B,"BB[[18,4,4]]",rho_p10_sigma0.0,0.375000000000
+clifford_robustness,B,"BB[[18,4,4]]",rho_p90_sigma0.0,0.375000000000
+clifford_robustness,B,"BB[[18,4,4]]",rho_min_sigma0.0,0.375000000000
+clifford_robustness,B,"BB[[18,4,4]]",rho_max_sigma0.0,0.375000000000
+clifford_robustness,B,"BB[[18,4,4]]",rho_tri_mean_sigma0.0,1.000000000000
+clifford_robustness,B,"BB[[18,4,4]]",rho_tri_median_sigma0.0,1.000000000000
+clifford_robustness,B,"BB[[18,4,4]]",rho_mean_sigma0.0_signed,1.137333333333
+clifford_robustness,B,"BB[[18,4,4]]",rho_median_sigma0.0_signed,1.175000000000
+clifford_robustness,B,"BB[[18,4,4]]",rho_p10_sigma0.0_signed,0.975000000000
+clifford_robustness,B,"BB[[18,4,4]]",rho_p90_sigma0.0_signed,1.241666666667
+clifford_robustness,B,"BB[[18,4,4]]",rho_min_sigma0.0_signed,0.708333333333
+clifford_robustness,B,"BB[[18,4,4]]",rho_max_sigma0.0_signed,1.375000000000
+clifford_robustness,B,"BB[[18,4,4]]",rho_tri_mean_sigma0.0_signed,0.237666666667
+clifford_robustness,B,"BB[[18,4,4]]",rho_tri_median_sigma0.0_signed,0.200000000000
+clifford_robustness,B,"BB[[18,4,4]]",rho_mean_sigma0.1,0.444782669867
+clifford_robustness,B,"BB[[18,4,4]]",rho_median_sigma0.1,0.443174951584
+clifford_robustness,B,"BB[[18,4,4]]",rho_p10_sigma0.1,0.422379805089
+clifford_robustness,B,"BB[[18,4,4]]",rho_p90_sigma0.1,0.466561792658
+clifford_robustness,B,"BB[[18,4,4]]",rho_min_sigma0.1,0.405385832642
+clifford_robustness,B,"BB[[18,4,4]]",rho_max_sigma0.1,0.527824241937
+clifford_robustness,B,"BB[[18,4,4]]",rho_tri_mean_sigma0.1,0.999777777778
+clifford_robustness,B,"BB[[18,4,4]]",rho_tri_median_sigma0.1,1.000000000000
+clifford_robustness,B,"BB[[18,4,4]]",rho_mean_sigma0.1_signed,1.292542735644
+clifford_robustness,B,"BB[[18,4,4]]",rho_median_sigma0.1_signed,1.311216855627
+clifford_robustness,B,"BB[[18,4,4]]",rho_p10_sigma0.1_signed,1.134091185483
+clifford_robustness,B,"BB[[18,4,4]]",rho_p90_sigma0.1_signed,1.422613002677
+clifford_robustness,B,"BB[[18,4,4]]",rho_min_sigma0.1_signed,0.772190968205
+clifford_robustness,B,"BB[[18,4,4]]",rho_max_sigma0.1_signed,1.554212203425
+clifford_robustness,B,"BB[[18,4,4]]",rho_tri_mean_sigma0.1_signed,0.240666666667
+clifford_robustness,B,"BB[[18,4,4]]",rho_tri_median_sigma0.1_signed,0.200000000000
+clifford_robustness,B,"BB[[18,4,4]]",rho_mean_sigma0.2,0.579280902080
+clifford_robustness,B,"BB[[18,4,4]]",rho_median_sigma0.2,0.567002803039
+clifford_robustness,B,"BB[[18,4,4]]",rho_p10_sigma0.2,0.507456671160
+clifford_robustness,B,"BB[[18,4,4]]",rho_p90_sigma0.2,0.668362732441
+clifford_robustness,B,"BB[[18,4,4]]",rho_min_sigma0.2,0.467517902466
+clifford_robustness,B,"BB[[18,4,4]]",rho_max_sigma0.2,0.808035526726
+clifford_robustness,B,"BB[[18,4,4]]",rho_tri_mean_sigma0.2,0.939777777778
+clifford_robustness,B,"BB[[18,4,4]]",rho_tri_median_sigma0.2,0.955555555556
+clifford_robustness,B,"BB[[18,4,4]]",rho_mean_sigma0.2_signed,1.498153470822
+clifford_robustness,B,"BB[[18,4,4]]",rho_median_sigma0.2_signed,1.506348460020
+clifford_robustness,B,"BB[[18,4,4]]",rho_p10_sigma0.2_signed,1.268348971873
+clifford_robustness,B,"BB[[18,4,4]]",rho_p90_sigma0.2_signed,1.690763953013
+clifford_robustness,B,"BB[[18,4,4]]",rho_min_sigma0.2_signed,1.040203394014
+clifford_robustness,B,"BB[[18,4,4]]",rho_max_sigma0.2_signed,1.974187256977
+clifford_robustness,B,"BB[[18,4,4]]",rho_tri_mean_sigma0.2_signed,0.241222222222
+clifford_robustness,B,"BB[[18,4,4]]",rho_tri_median_sigma0.2_signed,0.200000000000
+clifford_robustness,B,"BB[[18,4,4]]",rho_mean_sigma0.3,0.784083058272
+clifford_robustness,B,"BB[[18,4,4]]",rho_median_sigma0.3,0.762056337964
+clifford_robustness,B,"BB[[18,4,4]]",rho_p10_sigma0.3,0.628331308230
+clifford_robustness,B,"BB[[18,4,4]]",rho_p90_sigma0.3,0.965926890173
+clifford_robustness,B,"BB[[18,4,4]]",rho_min_sigma0.3,0.520328782875
+clifford_robustness,B,"BB[[18,4,4]]",rho_max_sigma0.3,1.260770046212
+clifford_robustness,B,"BB[[18,4,4]]",rho_tri_mean_sigma0.3,0.743111111111
+clifford_robustness,B,"BB[[18,4,4]]",rho_tri_median_sigma0.3,0.755555555556
+clifford_robustness,B,"BB[[18,4,4]]",rho_mean_sigma0.3_signed,1.787524279605
+clifford_robustness,B,"BB[[18,4,4]]",rho_median_sigma0.3_signed,1.764474364070
+clifford_robustness,B,"BB[[18,4,4]]",rho_p10_sigma0.3_signed,1.457799037998
+clifford_robustness,B,"BB[[18,4,4]]",rho_p90_sigma0.3_signed,2.119852755291
+clifford_robustness,B,"BB[[18,4,4]]",rho_min_sigma0.3_signed,1.116535254253
+clifford_robustness,B,"BB[[18,4,4]]",rho_max_sigma0.3_signed,2.668761567102
+clifford_robustness,B,"BB[[18,4,4]]",rho_tri_mean_sigma0.3_signed,0.189111111111
+clifford_robustness,B,"BB[[18,4,4]]",rho_tri_median_sigma0.3_signed,0.177777777778
+clifford_robustness,B,"IBM BB[[72,12,6]]",gamma_opt_ref,9.750000000000
+clifford_robustness,B,"IBM BB[[72,12,6]]",gamma_tw_ref,11.625000000000
+clifford_robustness,B,"IBM BB[[72,12,6]]",multi_coset_sectors,648
+clifford_robustness,B,"IBM BB[[72,12,6]]",two_coset_sectors,552
+clifford_robustness,B,"IBM BB[[72,12,6]]",three_coset_sectors,96
+clifford_robustness,B,"IBM BB[[72,12,6]]",triples_total,1392
+clifford_robustness,B,"IBM BB[[72,12,6]]",fast_uniform_vs_gamma_ratio,2.515082159632e-15
+clifford_robustness,B,"IBM BB[[72,12,6]]",gamma_ratio_ref,8.387096774194e-01
+clifford_robustness,B,"IBM BB[[72,12,6]]",fast_vs_independent_hetero,2.171929438020e-16
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_mean_sigma0.0,0.838709677419
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_median_sigma0.0,0.838709677419
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_p10_sigma0.0,0.838709677419
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_p90_sigma0.0,0.838709677419
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_min_sigma0.0,0.838709677419
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_max_sigma0.0,0.838709677419
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_tri_mean_sigma0.0,1.000000000000
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_tri_median_sigma0.0,1.000000000000
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_mean_sigma0.0_signed,1.033387096774
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_median_sigma0.0_signed,1.043010752688
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_p10_sigma0.0_signed,1.000000000000
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_p90_sigma0.0_signed,1.053763440860
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_min_sigma0.0_signed,0.956989247312
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_max_sigma0.0_signed,1.075268817204
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_tri_mean_sigma0.0_signed,0.245625000000
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_tri_median_sigma0.0_signed,0.208333333333
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_mean_sigma0.1,0.857685534272
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_median_sigma0.1,0.857897673021
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_p10_sigma0.1,0.852191214531
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_p90_sigma0.1,0.863128996133
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_min_sigma0.1,0.848134493598
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_max_sigma0.1,0.869712623960
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_tri_mean_sigma0.1,0.998802083333
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_tri_median_sigma0.1,1.000000000000
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_mean_sigma0.1_signed,1.086093995551
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_median_sigma0.1_signed,1.091355455118
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_p10_sigma0.1_signed,1.049291721459
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_p90_sigma0.1_signed,1.116578413118
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_min_sigma0.1_signed,0.960276729146
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_max_sigma0.1_signed,1.152992475715
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_tri_mean_sigma0.1_signed,0.255416666667
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_tri_median_sigma0.1_signed,0.250000000000
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_mean_sigma0.2,0.906540389364
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_median_sigma0.2,0.905819833552
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_p10_sigma0.2,0.888866416485
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_p90_sigma0.2,0.924558871245
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_min_sigma0.2,0.873875375859
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_max_sigma0.2,0.951663374203
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_tri_mean_sigma0.2,0.858697916667
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_tri_median_sigma0.2,0.864583333333
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_mean_sigma0.2_signed,1.173145516029
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_median_sigma0.2_signed,1.174075934647
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_p10_sigma0.2_signed,1.119584631530
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_p90_sigma0.2_signed,1.221813010277
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_min_sigma0.2_signed,1.006154522264
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_max_sigma0.2_signed,1.285108457505
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_tri_mean_sigma0.2_signed,0.219895833333
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_tri_median_sigma0.2_signed,0.197916666667
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_mean_sigma0.3,0.998281331190
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_median_sigma0.3,0.994403680836
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_p10_sigma0.3,0.952034080742
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_p90_sigma0.3,1.049211318391
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_min_sigma0.3,0.910560506862
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_max_sigma0.3,1.166511434408
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_tri_mean_sigma0.3,0.604062500000
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_tri_median_sigma0.3,0.604166666667
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_mean_sigma0.3_signed,1.301915713184
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_median_sigma0.3_signed,1.298228843033
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_p10_sigma0.3_signed,1.226255818106
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_p90_sigma0.3_signed,1.376902098367
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_min_sigma0.3_signed,1.124724665818
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_max_sigma0.3_signed,1.549771201552
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_tri_mean_sigma0.3_signed,0.145572916667
+clifford_robustness,B,"IBM BB[[72,12,6]]",rho_tri_median_sigma0.3_signed,0.145833333333

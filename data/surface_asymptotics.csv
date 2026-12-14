@@ -1,0 +1,265 @@
+part,d,quantity,value,note
+1,3,gamma,3.125,
+1,3,gamma_tw,1.125,
+1,3,rho,2.77777777777778,
+1,3,max_n,4,
+1,3,sum_n,18,exact integer
+1,3,sum_n2,50,exact integer
+1,5,gamma,19.40625,
+1,5,gamma_tw,4.5625,
+1,5,rho,4.25342465753425,
+1,5,max_n,8,
+1,5,sum_n,292,exact integer
+1,5,sum_n2,1242,exact integer
+1,5,rho_ratio_prev_over_this,0.653068527464663,rho_{d-2}/rho_d (so row 51 = rho_49/rho_51)
+1,5,gamma_ratio_prev_over_this,0.161030595813205,gamma_{d-2}/gamma_d
+1,5,gamma_tw_ratio_prev_over_this,0.246575342465753,gamma_tw_{d-2}/gamma_tw_d
+1,7,gamma,105.4296875,
+1,7,gamma_tw,17.9921875,
+1,7,rho,5.85974815458098,
+1,7,max_n,16,
+1,7,sum_n,4606,exact integer
+1,7,sum_n2,26990,exact integer
+1,7,rho_ratio_prev_over_this,0.725871581052343,rho_{d-2}/rho_d (so row 51 = rho_49/rho_51)
+1,7,gamma_ratio_prev_over_this,0.184068173397555,gamma_{d-2}/gamma_d
+1,7,gamma_tw_ratio_prev_over_this,0.253582283977421,gamma_tw_{d-2}/gamma_tw_d
+1,9,gamma,536.947265625,
+1,9,gamma_tw,69.18359375,
+1,9,rho,7.7611936084919,
+1,9,max_n,32,
+1,9,sum_n,70844,exact integer
+1,9,sum_n2,549834,exact integer
+1,9,rho_ratio_prev_over_this,0.755006053214489,rho_{d-2}/rho_d (so row 51 = rho_49/rho_51)
+1,9,gamma_ratio_prev_over_this,0.196350171142563,gamma_{d-2}/gamma_d
+1,9,gamma_tw_ratio_prev_over_this,0.260064366777709,gamma_tw_{d-2}/gamma_tw_d
+1,11,gamma,2629.546875,
+1,11,gamma_tw,260.810546875,
+1,11,rho,10.0822106563822,
+1,11,max_n,64,
+1,11,sum_n,1068280,exact integer
+1,11,sum_n2,10770624,exact integer
+1,11,rho_ratio_prev_over_this,0.769790859664187,rho_{d-2}/rho_d (so row 51 = rho_49/rho_51)
+1,11,gamma_ratio_prev_over_this,0.204197639802485,gamma_{d-2}/gamma_d
+1,11,gamma_tw_ratio_prev_over_this,0.265263788519864,gamma_tw_{d-2}/gamma_tw_d
+1,13,gamma,12544.9294433594,
+1,13,gamma_tw,968.303955078125,
+1,13,rho,12.9555697646068,
+1,13,max_n,128,
+1,13,sum_n,15864692,exact integer
+1,13,sum_n2,205536124,exact integer
+1,13,rho_ratio_prev_over_this,0.778214377257702,rho_{d-2}/rho_d (so row 51 = rho_49/rho_51)
+1,13,gamma_ratio_prev_over_this,0.209610335942698,gamma_{d-2}/gamma_d
+1,13,gamma_tw_ratio_prev_over_this,0.269347807067417,gamma_tw_{d-2}/gamma_tw_d
+1,15,gamma,58746.1407165527,
+1,15,gamma_tw,3552.34078979492,
+1,15,rho,16.5373043277034,
+1,15,max_n,256,
+1,15,sum_n,232806206,exact integer
+1,15,sum_n2,3849987078,exact integer
+1,15,rho_ratio_prev_over_this,0.7834148485073,rho_{d-2}/rho_d (so row 51 = rho_49/rho_51)
+1,15,gamma_ratio_prev_over_this,0.213544741668871,gamma_{d-2}/gamma_d
+1,15,gamma_tw_ratio_prev_over_this,0.272581943111946,gamma_tw_{d-2}/gamma_tw_d
+1,17,gamma,271320.998924255,
+1,17,gamma_tw,12909.0698699951,
+1,17,rho,21.0178581150059,
+1,17,max_n,512,
+1,17,sum_n,3384035212,exact integer
+1,17,sum_n2,71125171942,exact integer
+1,17,rho_ratio_prev_over_this,0.786821579878131,rho_{d-2}/rho_d (so row 51 = rho_49/rho_51)
+1,17,gamma_ratio_prev_over_this,0.216518960749341,gamma_{d-2}/gamma_d
+1,17,gamma_tw_ratio_prev_over_this,0.275181777275195,gamma_tw_{d-2}/gamma_tw_d
+1,19,gamma,1239827.0490303,
+1,19,gamma_tw,46551.8658866882,
+1,19,rho,26.6332406964774,
+1,19,max_n,1024,
+1,19,sum_n,48813169324,exact integer
+1,19,sum_n2,1300052887764,exact integer
+1,19,rho_ratio_prev_over_this,0.78915886934427,rho_{d-2}/rho_d (so row 51 = rho_49/rho_51)
+1,19,gamma_ratio_prev_over_this,0.218837779943954,gamma_{d-2}/gamma_d
+1,19,gamma_tw_ratio_prev_over_this,0.277305100968821,gamma_tw_{d-2}/gamma_tw_d
+1,21,gamma,5617923.64828968,
+1,21,gamma_tw,166813.529275894,
+1,21,rho,33.6778657742931,
+1,21,max_n,2048,
+1,21,sum_n,699666653096,exact integer
+1,21,sum_n2,23563279629716,exact integer
+1,21,rho_ratio_prev_over_this,0.790823292514189,rho_{d-2}/rho_d (so row 51 = rho_49/rho_51)
+1,21,gamma_ratio_prev_over_this,0.220691331290655,gamma_{d-2}/gamma_d
+1,21,gamma_tw_ratio_prev_over_this,0.279065289780517,gamma_tw_{d-2}/gamma_tw_d
+1,23,gamma,25282751.694752,
+1,23,gamma_tw,594606.830946922,
+1,23,rho,42.5201164515529,
+1,23,max_n,4096,
+1,23,sum_n,9975847237872,exact integer
+1,23,sum_n2,424174186257220,exact integer
+1,23,rho_ratio_prev_over_this,0.792045473644585,rho_{d-2}/rho_d (so row 51 = rho_49/rho_51)
+1,23,gamma_ratio_prev_over_this,0.222203805824499,gamma_{d-2}/gamma_d
+1,23,gamma_tw_ratio_prev_over_this,0.280544253099549,gamma_tw_{d-2}/gamma_tw_d
+1,25,gamma,113142460.240479,
+1,25,gamma_tw,2110016.66159606,
+1,25,rho,53.6215956488685,
+1,25,max_n,8192,
+1,25,sum_n,141600821180784,exact integer
+1,25,sum_n2,7.59286197690373e+15,exact integer
+1,25,rho_ratio_prev_over_this,0.792966265494753,rho_{d-2}/rho_d (so row 51 = rho_49/rho_51)
+1,25,gamma_ratio_prev_over_this,0.22345944785905,gamma_{d-2}/gamma_d
+1,25,gamma_tw_ratio_prev_over_this,0.281801960036254,gamma_tw_{d-2}/gamma_tw_d
+1,27,gamma,503936601.876108,
+1,27,gamma_tw,7458972.82720789,
+1,27,rho,67.5611258480407,
+1,27,max_n,16384,
+1,27,sum_n,2.00225277216316e+15,exact integer
+1,27,sum_n2,1.35274451519704e+17,exact integer
+1,27,rho_ratio_prev_over_this,0.793675282580027,rho_{d-2}/rho_d (so row 51 = rho_49/rho_51)
+1,27,gamma_ratio_prev_over_this,0.224517250422495,gamma_{d-2}/gamma_d
+1,27,gamma_tw_ratio_prev_over_this,0.282883006879903,gamma_tw_{d-2}/gamma_tw_d
+1,29,gamma,2235548573.56017,
+1,29,gamma_tw,26280545.1226889,
+1,29,rho,85.0647717969193,
+1,29,max_n,32768,
+1,29,sum_n,2.82185204557502e+16,exact integer
+1,29,sum_n2,2.40040200301509e+18,exact integer
+1,29,rho_ratio_prev_over_this,0.794231553448869,rho_{d-2}/rho_d (so row 51 = rho_49/rho_51)
+1,29,gamma_ratio_prev_over_this,0.225419661123076,gamma_{d-2}/gamma_d
+1,29,gamma_tw_ratio_prev_over_this,0.283821084851407,gamma_tw_{d-2}/gamma_tw_d
+1,31,gamma,9883151479.24454,
+1,31,gamma_tw,92328405.6545413,
+1,31,rho,107.043454386331,
+1,31,max_n,65536,
+1,31,sum_n,3.96547482778076e+17,exact integer
+1,31,sum_n2,4.24478123847693e+19,exact integer
+1,31,rho_ratio_prev_over_this,0.794675137163566,rho_{d-2}/rho_d (so row 51 = rho_49/rho_51)
+1,31,gamma_ratio_prev_over_this,0.226197946905399,gamma_{d-2}/gamma_d
+1,31,gamma_tw_ratio_prev_over_this,0.284642033363177,gamma_tw_{d-2}/gamma_tw_d
+1,33,gamma,43561982255.5387,
+1,33,gamma_tw,323543875.478278,
+1,33,rho,134.640107747808,
+1,33,max_n,131072,
+1,33,sum_n,5.5584414560012e+18,exact integer
+1,33,sum_n2,7.48389156545883e+20,exact integer
+1,33,rho_ratio_prev_over_this,0.795033932881515,rho_{d-2}/rho_d (so row 51 = rho_49/rho_51)
+1,33,gamma_ratio_prev_over_this,0.226875614182776,gamma_{d-2}/gamma_d
+1,33,gamma_tw_ratio_prev_over_this,0.285365950809785,gamma_tw_{d-2}/gamma_tw_d
+1,35,gamma,191505942972.554,
+1,35,gamma_tw,1131237980.60378,
+1,35,rho,169.288820085708,
+1,35,max_n,262144,
+1,35,sum_n,7.77380820909812e+19,exact integer
+1,35,sum_n2,1.31601881929081e+22,exact integer
+1,35,rho_ratio_prev_over_this,0.795327817156748,rho_{d-2}/rho_d (so row 51 = rho_49/rho_51)
+1,35,gamma_ratio_prev_over_this,0.227470654849505,gamma_{d-2}/gamma_d
+1,35,gamma_tw_ratio_prev_over_this,0.286008674589931,gamma_tw_{d-2}/gamma_tw_d
+1,37,gamma,839949176393.952,
+1,37,gamma_tw,3947333353.36553,
+1,37,rho,212.789015064513,
+1,37,max_n,524288,
+1,37,sum_n,1.08503473018336e+21,exact integer
+1,37,sum_n2,2.30883471546506e+23,exact integer
+1,37,rho_ratio_prev_over_this,0.795571237708788,rho_{d-2}/rho_d (so row 51 = rho_49/rho_51)
+1,37,gamma_ratio_prev_over_this,0.227997060244433,gamma_{d-2}/gamma_d
+1,37,gamma_tw_ratio_prev_over_this,0.286582834368239,gamma_tw_{d-2}/gamma_tw_d
+1,39,gamma,3676475583671.44,
+1,39,gamma_tw,13749050600.6192,
+1,39,rho,267.39850557433,
+1,39,max_n,1048576,
+1,39,sum_n,1.51172410062615e+22,exact integer
+1,39,sum_n2,4.0423276534813e+24,exact integer
+1,39,rho_ratio_prev_over_this,0.7957748851568,rho_{d-2}/rho_d (so row 51 = rho_49/rho_51)
+1,39,gamma_ratio_prev_over_this,0.228465865549188,gamma_{d-2}/gamma_d
+1,39,gamma_tw_ratio_prev_over_this,0.287098612698956,gamma_tw_{d-2}/gamma_tw_d
+1,41,gamma,16062482748222.5,
+1,41,gamma_tw,47812091070.5333,
+1,41,rho,335.950224902877,
+1,41,max_n,2097152,
+1,41,sum_n,2.10279800321346e+23,exact integer
+1,41,sum_n2,7.06435462104881e+25,exact integer
+1,41,rho_ratio_prev_over_this,0.795946797331764,rho_{d-2}/rho_d (so row 51 = rho_49/rho_51)
+1,41,gamma_ratio_prev_over_this,0.228885885283101,gamma_{d-2}/gamma_d
+1,41,gamma_tw_ratio_prev_over_this,0.287564302099575,gamma_tw_{d-2}/gamma_tw_d
+1,43,gamma,70061003331472.4,
+1,43,gamma_tw,166021861417.062,
+1,43,rho,421.99866170319,
+1,43,max_n,4194304,
+1,43,sum_n,2.9206874734892e+24,exact integer
+1,43,sum_n2,1.23252620506571e+27,exact integer
+1,43,rho_ratio_prev_over_this,0.796093105004123,rho_{d-2}/rho_d (so row 51 = rho_49/rho_51)
+1,43,gamma_ratio_prev_over_this,0.22926424093911,gamma_{d-2}/gamma_d
+1,43,gamma_tw_ratio_prev_over_this,0.287986718510673,gamma_tw_{d-2}/gamma_tw_d
+1,45,gamma,305134777568129,
+1,45,gamma_tw,575722130987.792,
+1,45,rho,530.003557522785,
+1,45,max_n,8388608,
+1,45,sum_n,4.05128433528995e+25,exact integer
+1,45,sum_n2,2.14719511024001e+28,exact integer
+1,45,rho_ratio_prev_over_this,0.796218545542589,rho_{d-2}/rho_d (so row 51 = rho_49/rho_51)
+1,45,gamma_ratio_prev_over_this,0.229606745877499,gamma_{d-2}/gamma_d
+1,45,gamma_tw_ratio_prev_over_this,0.288371512021277,gamma_tw_{d-2}/gamma_tw_d
+1,47,gamma,1.32714500349615e+15,
+1,47,gamma_tw,1994026548418.82,
+1,47,rho,665.560348004655,
+1,47,max_n,16777216,
+1,47,sum_n,5.61268576276616e+26,exact integer
+1,47,sum_n2,3.73558108950742e+29,exact integer
+1,47,rho_ratio_prev_over_this,0.796326823122398,rho_{d-2}/rho_d (so row 51 = rho_49/rho_51)
+1,47,gamma_ratio_prev_over_this,0.2299181903743,gamma_{d-2}/gamma_d
+1,47,gamma_tw_ratio_prev_over_this,0.288723403128367,gamma_tw_{d-2}/gamma_tw_d
+1,49,gamma,5.76511846158321e+15,
+1,49,gamma_tw,6898639091850.07,
+1,49,rho,835.689240272624,
+1,49,max_n,33554432,
+1,49,sum_n,7.76717711085487e+27,exact integer
+1,49,sum_n2,6.49094633883322e+30,exact integer
+1,49,rho_ratio_prev_over_this,0.796420865473309,rho_{d-2}/rho_d (so row 51 = rho_49/rho_51)
+1,49,gamma_ratio_prev_over_this,0.230202555652549,gamma_{d-2}/gamma_d
+1,49,gamma_tw_ratio_prev_over_this,0.289046364343733,gamma_tw_{d-2}/gamma_tw_d
+1,51,gamma,2.50153562318078e+16,
+1,51,gamma_tw,23842363363405,
+1,51,rho,1049.19784379275,
+1,51,max_n,67108864,
+1,51,sum_n,1.07376458759063e+29,exact integer
+1,51,sum_n2,1.1265914900411e+32,exact integer
+1,51,rho_ratio_prev_over_this,0.796503009624652,rho_{d-2}/rho_d (so row 51 = rho_49/rho_51)
+1,51,gamma_ratio_prev_over_this,0.230463176624791,gamma_{d-2}/gamma_d
+1,51,gamma_tw_ratio_prev_over_this,0.289343761216164,gamma_tw_{d-2}/gamma_tw_d
+1,49,rho_d_over_rho_dp2,0.796503009624652,rho_49/rho_51
+2,0,brief_mu_coh_over_4,4.23275,value quoted in the brief (differs in 5th decimal)
+2,0,brief_penalty_limit,0.797353,value quoted in the brief (differs in 5th decimal)
+2,0,saddle_x_star,0.392540688543147,exact algebraic saddle point
+2,0,saddle_u_star,0.630993184924366,exact algebraic saddle point
+2,0,saddle_mu_tw,13.5,exact algebraic saddle point
+2,0,saddle_mu_tw_over_4,3.375,exact algebraic saddle point
+2,0,saddle_mu_coh,16.9312404716022,exact algebraic saddle point
+2,0,saddle_mu_coh_over_4,4.23281011790054,exact algebraic saddle point
+2,0,saddle_penalty_limit,0.797342641411467,exact algebraic saddle point
+2,0,saddle_penalty_closed_form,0.797342641411467,exact algebraic saddle point
+2,0,saddle_residual,0,exact algebraic saddle point
+2,19,cyl_tw,3873126400,[x^(w-1) y^w] 1/(1-A B1)
+2,19,cyl_coh,32688150792,[x^(w-1) y^w] 1/(1-A B2)
+2,19,cyl_tw_ratio,12.7941805733847,measured growth ratio
+2,19,cyl_coh_ratio,16.0358547538866,measured growth ratio
+2,19,cyl_penalty,0.797848369777967,cyl rho_d/rho_{d+2}
+2,39,cyl_tw,5.48041930351156e+20,[x^(w-1) y^w] 1/(1-A B1)
+2,39,cyl_coh,4.4423895730991e+22,[x^(w-1) y^w] 1/(1-A B2)
+2,39,cyl_tw_ratio,13.1547804422298,measured growth ratio
+2,39,cyl_coh_ratio,16.4963573149,measured growth ratio
+2,39,cyl_penalty,0.797435469608072,cyl rho_d/rho_{d+2}
+2,79,cyl_tw,1.56277143114119e+43,[x^(w-1) y^w] 1/(1-A B1)
+2,79,cyl_coh,1.1731350268394e+47,[x^(w-1) y^w] 1/(1-A B2)
+2,79,cyl_tw_ratio,13.3293229402978,measured growth ratio
+2,79,cyl_coh_ratio,16.7167632975949,measured growth ratio
+2,79,cyl_penalty,0.797362665427913,cyl rho_d/rho_{d+2}
+2,119,cyl_tw,5.15418357233447e+65,[x^(w-1) y^w] 1/(1-A B1)
+2,119,cyl_coh,3.58569835304668e+71,[x^(w-1) y^w] 1/(1-A B2)
+2,119,cyl_tw_ratio,13.3866441911379,measured growth ratio
+2,119,cyl_coh_ratio,16.7888948994247,measured growth ratio
+2,119,cyl_penalty,0.797351122353896,cyl rho_d/rho_{d+2}
+2,159,cyl_tw,1.80377430777811e+88,[x^(w-1) y^w] 1/(1-A B1)
+2,159,cyl_coh,1.16313150878794e+96,[x^(w-1) y^w] 1/(1-A B2)
+2,159,cyl_tw_ratio,13.4151438168439,measured growth ratio
+2,159,cyl_coh_ratio,16.8247184502376,measured growth ratio
+2,159,cyl_penalty,0.797347299244373,cyl rho_d/rho_{d+2}
+2,199,cyl_tw,6.52066705522664e+110,[x^(w-1) y^w] 1/(1-A B1)
+2,199,cyl_coh,3.89761556766861e+120,[x^(w-1) y^w] 1/(1-A B2)
+2,199,cyl_tw_ratio,13.4321921277064,measured growth ratio
+2,199,cyl_coh_ratio,16.8461360572713,measured growth ratio
+2,199,cyl_penalty,0.797345580140239,cyl rho_d/rho_{d+2}
